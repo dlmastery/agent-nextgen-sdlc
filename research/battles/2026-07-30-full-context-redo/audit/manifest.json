@@ -1,0 +1,38 @@
+{
+  "run_id": "agent-nextgen-sdlc-battle-redo-20260730T030619Z",
+  "created_at": "2026-07-30T03:06:19Z",
+  "source_repo": "[REDACTED_HOME]/Desktop/agent-nextgen-sdlc",
+  "source_head": "26b01c66c383a5fb61de741edc2bfb729ef7c973",
+  "snapshot_path": "/tmp/agent-nextgen-sdlc-battle-redo-20260730T030619Z/snapshot",
+  "snapshot_commit": "d8eb88808868572ef27d7342a2a8ba4fd010b4d5",
+  "full_context_sha256": "dcb415b61be7689c4a7e65369b655aa445f0fd32f2547ff14db12005e7ce12e1",
+  "repository_files": [
+    "README.md",
+    "papers/agent-first-human-second.md",
+    "papers/beyond-the-specification.md",
+    "research/adversarial-review-notes.md",
+    "research/claim-source-map-agent-first.md",
+    "research/claim-source-map-beyond-specification.md",
+    "research/complete-spec-doctrine-corpus.md",
+    "research/evidence-admissibility-ledger.md",
+    "research/openalex-evidence.json",
+    "research/preliminary-evidence-audit.md",
+    "research/preregistration-evaluation-protocol.md",
+    "research/source-pinpoint-register.md",
+    "research/validation-report.md"
+  ],
+  "context_files": [
+    "PROJECT-CONTEXT.md",
+    "SNAPSHOT-PROVENANCE.md",
+    "USER-BRIEF.md",
+    "USER-CONTEXT.md"
+  ],
+  "required_contenders": [
+    "claude",
+    "codex",
+    "grok",
+    "opencode",
+    "antigravity"
+  ],
+  "raw_log_policy": "complete stdout/event stream and stderr per attempt"
+}

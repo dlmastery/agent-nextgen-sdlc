@@ -358,6 +358,8 @@ Current research controls:
 - [Adversarial review notes](./research/adversarial-review-notes.md)
 - [Validation report](./research/validation-report.md)
 - [Evidence admissibility ledger](./research/evidence-admissibility-ledger.md)
+- [2026-07-30 hostile-review battle artifacts — superseded context-incomplete run](./research/battles/2026-07-30-hostile-review/README.md)
+- [2026-07-30 full-context five-CLI hostile-review redo](./research/battles/2026-07-30-full-context-redo/README.md)
 
 `research/openalex-evidence.json` is preserved as a failed-retrieval record: every query returned HTTP 429 and it contains no works. It is not evidence.
 

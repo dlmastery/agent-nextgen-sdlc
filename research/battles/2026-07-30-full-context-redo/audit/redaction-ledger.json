@@ -1,0 +1,357 @@
+{
+  "policy": "minimal public-copy redaction; exact originals retained locally",
+  "files": [
+    {
+      "file": "context/FULL_CONTEXT.public.md",
+      "source_bytes": 170990,
+      "public_bytes": 171005,
+      "redactions": {
+        "home_path": 5
+      }
+    },
+    {
+      "file": "context/USER-BRIEF.md",
+      "source_bytes": 3260,
+      "public_bytes": 3260,
+      "redactions": {}
+    },
+    {
+      "file": "context/USER-CONTEXT.md",
+      "source_bytes": 1778,
+      "public_bytes": 1778,
+      "redactions": {}
+    },
+    {
+      "file": "context/PROJECT-CONTEXT.md",
+      "source_bytes": 1970,
+      "public_bytes": 1973,
+      "redactions": {
+        "home_path": 1
+      }
+    },
+    {
+      "file": "context/SNAPSHOT-PROVENANCE.md",
+      "source_bytes": 955,
+      "public_bytes": 958,
+      "redactions": {
+        "home_path": 1
+      }
+    },
+    {
+      "file": "context/claude-task.md",
+      "source_bytes": 1329,
+      "public_bytes": 1329,
+      "redactions": {}
+    },
+    {
+      "file": "context/codex-task.md",
+      "source_bytes": 1431,
+      "public_bytes": 1431,
+      "redactions": {}
+    },
+    {
+      "file": "context/grok-task.md",
+      "source_bytes": 1358,
+      "public_bytes": 1358,
+      "redactions": {}
+    },
+    {
+      "file": "context/opencode-task.md",
+      "source_bytes": 1385,
+      "public_bytes": 1385,
+      "redactions": {}
+    },
+    {
+      "file": "context/antigravity-task.md",
+      "source_bytes": 1453,
+      "public_bytes": 1453,
+      "redactions": {}
+    },
+    {
+      "file": "raw/antigravity.attempt1.meta",
+      "source_bytes": 184,
+      "public_bytes": 184,
+      "redactions": {}
+    },
+    {
+      "file": "raw/antigravity.attempt1.stderr.log",
+      "source_bytes": 58,
+      "public_bytes": 61,
+      "redactions": {
+        "home_path": 1
+      }
+    },
+    {
+      "file": "raw/antigravity.attempt1.stdout.log",
+      "source_bytes": 0,
+      "public_bytes": 0,
+      "redactions": {}
+    },
+    {
+      "file": "raw/antigravity.attempt2.meta",
+      "source_bytes": 225,
+      "public_bytes": 225,
+      "redactions": {}
+    },
+    {
+      "file": "raw/antigravity.attempt2.stderr.log",
+      "source_bytes": 0,
+      "public_bytes": 0,
+      "redactions": {}
+    },
+    {
+      "file": "raw/antigravity.attempt2.stdout.log",
+      "source_bytes": 54614,
+      "public_bytes": 54617,
+      "redactions": {
+        "home_path": 1
+      }
+    },
+    {
+      "file": "raw/antigravity.readiness.stderr.log",
+      "source_bytes": 0,
+      "public_bytes": 0,
+      "redactions": {}
+    },
+    {
+      "file": "raw/antigravity.readiness.stdout.log",
+      "source_bytes": 320,
+      "public_bytes": 320,
+      "redactions": {}
+    },
+    {
+      "file": "raw/claude.attempt1.meta",
+      "source_bytes": 177,
+      "public_bytes": 177,
+      "redactions": {}
+    },
+    {
+      "file": "raw/claude.attempt1.stderr.log",
+      "source_bytes": 0,
+      "public_bytes": 0,
+      "redactions": {}
+    },
+    {
+      "file": "raw/claude.attempt1.stdout.jsonl",
+      "source_bytes": 647950,
+      "public_bytes": 638130,
+      "redactions": {
+        "home_path": 3,
+        "session_id": 691
+      }
+    },
+    {
+      "file": "raw/claude.readiness.stderr.log",
+      "source_bytes": 0,
+      "public_bytes": 0,
+      "redactions": {}
+    },
+    {
+      "file": "raw/claude.readiness.stdout.jsonl",
+      "source_bytes": 14360,
+      "public_bytes": 14076,
+      "redactions": {
+        "home_path": 1,
+        "email": 1,
+        "organization": 1,
+        "session_id": 22
+      }
+    },
+    {
+      "file": "raw/codex.attempt1.meta",
+      "source_bytes": 176,
+      "public_bytes": 176,
+      "redactions": {}
+    },
+    {
+      "file": "raw/codex.attempt1.stderr.log",
+      "source_bytes": 0,
+      "public_bytes": 0,
+      "redactions": {}
+    },
+    {
+      "file": "raw/codex.attempt1.stdout.jsonl",
+      "source_bytes": 209600,
+      "public_bytes": 209585,
+      "redactions": {
+        "session_id": 1
+      }
+    },
+    {
+      "file": "raw/codex.readiness.stderr.log",
+      "source_bytes": 63,
+      "public_bytes": 63,
+      "redactions": {}
+    },
+    {
+      "file": "raw/codex.readiness.stdout.jsonl",
+      "source_bytes": 1005,
+      "public_bytes": 990,
+      "redactions": {
+        "session_id": 1
+      }
+    },
+    {
+      "file": "raw/grok.attempt1.meta",
+      "source_bytes": 177,
+      "public_bytes": 177,
+      "redactions": {}
+    },
+    {
+      "file": "raw/grok.attempt1.stderr.log",
+      "source_bytes": 59,
+      "public_bytes": 62,
+      "redactions": {
+        "home_path": 1
+      }
+    },
+    {
+      "file": "raw/grok.attempt1.stdout.log",
+      "source_bytes": 0,
+      "public_bytes": 0,
+      "redactions": {}
+    },
+    {
+      "file": "raw/grok.attempt2.meta",
+      "source_bytes": 218,
+      "public_bytes": 218,
+      "redactions": {}
+    },
+    {
+      "file": "raw/grok.attempt2.stderr.log",
+      "source_bytes": 0,
+      "public_bytes": 0,
+      "redactions": {}
+    },
+    {
+      "file": "raw/grok.attempt2.stdout.log",
+      "source_bytes": 35541,
+      "public_bytes": 35541,
+      "redactions": {}
+    },
+    {
+      "file": "raw/grok.readiness.stderr.log",
+      "source_bytes": 0,
+      "public_bytes": 0,
+      "redactions": {}
+    },
+    {
+      "file": "raw/grok.readiness.stdout.log",
+      "source_bytes": 73,
+      "public_bytes": 73,
+      "redactions": {}
+    },
+    {
+      "file": "raw/opencode.attempt1.meta",
+      "source_bytes": 179,
+      "public_bytes": 179,
+      "redactions": {}
+    },
+    {
+      "file": "raw/opencode.attempt1.stderr.log",
+      "source_bytes": 1421,
+      "public_bytes": 1421,
+      "redactions": {}
+    },
+    {
+      "file": "raw/opencode.attempt1.stdout.jsonl",
+      "source_bytes": 0,
+      "public_bytes": 0,
+      "redactions": {}
+    },
+    {
+      "file": "raw/opencode.attempt2.meta",
+      "source_bytes": 228,
+      "public_bytes": 228,
+      "redactions": {}
+    },
+    {
+      "file": "raw/opencode.attempt2.stderr.log",
+      "source_bytes": 0,
+      "public_bytes": 0,
+      "redactions": {}
+    },
+    {
+      "file": "raw/opencode.attempt2.stdout.jsonl",
+      "source_bytes": 451825,
+      "public_bytes": 450919,
+      "redactions": {
+        "home_path": 10,
+        "session_id": 104
+      }
+    },
+    {
+      "file": "raw/opencode.readiness.stderr.log",
+      "source_bytes": 5,
+      "public_bytes": 5,
+      "redactions": {}
+    },
+    {
+      "file": "raw/opencode.readiness.stdout.jsonl",
+      "source_bytes": 30981,
+      "public_bytes": 30857,
+      "redactions": {
+        "email": 4,
+        "session_id": 12
+      }
+    },
+    {
+      "file": "final/antigravity.md",
+      "source_bytes": 54614,
+      "public_bytes": 54617,
+      "redactions": {
+        "home_path": 1
+      }
+    },
+    {
+      "file": "final/claude.md",
+      "source_bytes": 76685,
+      "public_bytes": 76685,
+      "redactions": {}
+    },
+    {
+      "file": "final/codex.md",
+      "source_bytes": 48076,
+      "public_bytes": 48076,
+      "redactions": {}
+    },
+    {
+      "file": "final/grok.md",
+      "source_bytes": 35541,
+      "public_bytes": 35541,
+      "redactions": {}
+    },
+    {
+      "file": "final/opencode.md",
+      "source_bytes": 46315,
+      "public_bytes": 46315,
+      "redactions": {}
+    },
+    {
+      "file": "audit/manifest.json",
+      "source_bytes": 1371,
+      "public_bytes": 1374,
+      "redactions": {
+        "home_path": 1
+      }
+    },
+    {
+      "file": "audit/payload-manifest.json",
+      "source_bytes": 1167,
+      "public_bytes": 1167,
+      "redactions": {}
+    },
+    {
+      "file": "audit/output-audit.json",
+      "source_bytes": 2140,
+      "public_bytes": 2140,
+      "redactions": {}
+    },
+    {
+      "file": "audit/extract-and-audit.py",
+      "source_bytes": 3157,
+      "public_bytes": 3157,
+      "redactions": {}
+    }
+  ]
+}

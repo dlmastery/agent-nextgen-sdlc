@@ -1,0 +1,174 @@
+diff --git a/README.md b/README.md
+index 3477f87..1304961 100644
+--- a/README.md
++++ b/README.md
+@@ -358,6 +358,8 @@ Current research controls:
+ - [Adversarial review notes](./research/adversarial-review-notes.md)
+ - [Validation report](./research/validation-report.md)
+ - [Evidence admissibility ledger](./research/evidence-admissibility-ledger.md)
++- [Primary-source pinpoint register](./research/source-pinpoint-register.md)
++- [Operational preregistration and evaluation protocol](./research/preregistration-evaluation-protocol.md)
+ 
+ `research/openalex-evidence.json` is preserved as a failed-retrieval record: every query returned HTTP 429 and it contains no works. It is not evidence.
+ 
+diff --git a/papers/agent-first-human-second.md b/papers/agent-first-human-second.md
+index 24607df..5f117ce 100644
+--- a/papers/agent-first-human-second.md
++++ b/papers/agent-first-human-second.md
+@@ -5,10 +5,12 @@
+ **Draft date:** 2026-07-30  
+ **Evidence map:** [`../research/claim-source-map-agent-first.md`](../research/claim-source-map-agent-first.md)  
+ **Adversarial review:** [`../research/adversarial-review-notes.md`](../research/adversarial-review-notes.md)
++**Source pinpoints:** [`../research/source-pinpoint-register.md`](../research/source-pinpoint-register.md)
++**Evaluation protocol:** [`../research/preregistration-evaluation-protocol.md`](../research/preregistration-evaluation-protocol.md)
+ 
+ ## Abstract
+ 
+-This working paper develops a conditional operating model for software delivery in which AI agents lead bounded technical execution while humans and human institutions retain authority over product intent, contested values, deployment boundaries, exceptions, and acceptance of residual risk. It separates autonomy into proposal, decision, execution, assurance, release, recovery, and risk-acceptance authority rather than assigning a system one global level. The proposed model connects three continuously revised objects: living intent, an inspectable technical blueprint, and runtime assurance evidence. The paper does not claim that present agents reliably operate enterprise software without close supervision. Current evidence instead shows that measured coding performance depends on task construction, interfaces, scaffolds, environments, and evaluation horizons, while bounded human studies and security research identify comprehension, confidence, and tool-use risks. Agent-first delivery is therefore treated as a frontier proposition. The paper derives evaluation hypotheses concerning intervention frequency, situation awareness, containment, traceability, assurance independence, and comparative outcomes; operational falsifiers remain future preregistration work.
++This working paper develops a conditional operating model for software delivery in which AI agents lead bounded technical execution while humans and human institutions retain authority over product intent, contested values, deployment boundaries, exceptions, and acceptance of residual risk. It separates autonomy into proposal, decision, execution, assurance, release, recovery, and risk-acceptance authority rather than assigning a system one global level. The proposed model connects three continuously revised objects: living intent, an inspectable technical blueprint, and runtime assurance evidence. The paper does not claim that present agents reliably operate enterprise software without close supervision. Current evidence instead shows that measured coding performance depends on task construction, interfaces, scaffolds, environments, and evaluation horizons, while bounded human studies and security research identify comprehension, confidence, and tool-use risks. Agent-first delivery is therefore treated as a frontier proposition. The paper derives evaluation hypotheses concerning intervention frequency, situation awareness, containment, traceability, assurance independence, and comparative outcomes. A linked operational protocol now specifies comparators, populations, metrics, observation periods, severe-tail rules, and retain/narrow/reject logic; task-specific numerical margins still require a timestamped Threshold Registry before confirmatory data collection.
+ 
+ ## 1. Thesis and non-claim
+ 
+@@ -18,7 +20,7 @@ This working paper develops a conditional operating model for software delivery
+ 
+ > `EVIDENCE` Existing coding benchmarks measure narrower systems and tasks than end-to-end software delivery. Original SWE-bench tested issue resolution in 12 Python repositories, and reported outcomes differed across evaluated model, retrieval, and scaffold setups ([Jimenez et al.](https://arxiv.org/abs/2310.06770v3)). SWE-agent's controlled ablations specifically found interface, command, feedback, and guardrail effects in its evaluated setting ([Yang et al.](https://arxiv.org/abs/2405.15793v3)). These studies do not demonstrate reliable architecture, deployment, security operations, incident response, or long-term ownership.
+ 
+-The proposal is thus not a description of current universal readiness. It is an operating hypothesis with provisional rejection criteria that still require preregistered metrics and thresholds.
++The proposal is thus not a description of current universal readiness. It is an operating hypothesis governed by the linked preregistration protocol; no confirmatory claim is enabled until the primary task stratum and numerical margins are frozen before data collection.
+ 
+ ## 2. Research questions
+ 
+@@ -125,7 +127,7 @@ A candidate loop is:
+ 
+ > `FRONTIER PROPOSITION` Nested review can replace some routine human technical review only where assurance independence is demonstrated, common-mode errors are measured, and humans retain effective intervention and recovery powers.
+ 
+-A Simplex-style separation between a capable controller and an assured fallback motivates, but does not validate, independently enforced safety envelopes for selected deployment actions ([Seto et al.](https://doi.org/10.1109/ACC.1998.703255)). Architecture and product decisions may lack a simple safe fallback.
++The candidate architecture separates capable execution from independently enforced safety envelopes and recovery for selected deployment actions. This is a `FRONTIER PROPOSITION`, not evidence: the intended Simplex primary-source analogy remains blocked pending inspection of the original substantive text (pinpoint register AF-S11). Architecture and product decisions may also lack a simple safe fallback.
+ 
+ ## 8. Human roles and accountability
+ 
+@@ -151,9 +153,9 @@ Responsibility must not collapse onto a nominal approver. It should be allocated
+ 
+ This paper does not establish current readiness, legal compliance, universal economic advantage, safety in high-consequence domains, reliable interpretation of contested intent, independent peer-agent review, or a guaranteed autonomy timeline. Its sources are purposive rather than systematic. Benchmark and early-assistant results may not transfer to current systems or embedded organizational work.
+ 
+-## 11. Evaluation and provisional rejection agenda
++## 11. Operational evaluation and rejection agenda
+ 
+-The criteria below are not yet preregistered falsifiers. Terms such as risk-adjusted loss, meaningful comprehension, and assurance independence require task-specific metrics, minimum effect sizes, observation periods, severe-tail rules, and decision thresholds before a comparative study begins.
++The repository's [operational preregistration and evaluation protocol](../research/preregistration-evaluation-protocol.md) now defines the study arms (`H`, `C`, `S`, `A`), professional and system populations, T1–T4 task strata, treatment fidelity, protected outcomes, metric formulas, randomization, budget matching, blinding, multiplicity, missing-data handling, observation windows, severe-tail suspension rules, and claim-level retain/narrow/reject decisions. It also requires a pre-data Threshold Registry for every claim × stratum × metric. Because those task-specific numerical margins and samples are not yet frozen, the draft has an operational protocol but not a completed empirical preregistration.
+ 
+ - **AF1 — Strategic steering:** reject for a task class if continuous approval yields lower risk-adjusted loss without prohibitive latency.
+ - **AF2 — Traceability:** weaken if intent–blueprint–evidence links do not improve drift detection or resolution over simpler controls.
+@@ -162,7 +164,7 @@ The criteria below are not yet preregistered falsifiers. Terms such as risk-adju
+ - **AF5 — Nested assurance:** weaken if gains vanish after controlling for compute, tests, and tools, or if correlated failures dominate.
+ - **AF6 — Comparative performance:** reject wherever matched agent-first systems are worse on quality, security, maintainability, recovery, total cost, or effective human control.
+ 
+-Experiments should compare human-led, stepwise-supervised, strategically steered agent-led, and bounded autonomous conditions. Outcomes should include task success, defect escape, security findings, rollback frequency, recovery time, intervention burden, assurance disagreement, human comprehension, total labor and compute, variance, and severe-tail events.
++The principal AF6 contrast is strategically steered agent-led execution against human-led and continuously supervised execution; bounded autonomy is reported separately. Agent-first is retained for a registered stratum only if it is noninferior on every protected outcome and meaningful human control, passes severe-tail rules, and improves a designated efficiency outcome by the frozen minimum consequential effect. Any protected-margin breach, sentinel-event boundary, ineffective veto/recovery, or verification/incident cost that erases the benefit rejects it for that stratum. No pooled average establishes universal superiority.
+ 
+ ## 12. Conclusion
+ 
+diff --git a/papers/beyond-the-specification.md b/papers/beyond-the-specification.md
+index 8313392..d498ffc 100644
+--- a/papers/beyond-the-specification.md
++++ b/papers/beyond-the-specification.md
+@@ -7,10 +7,12 @@
+ **Draft date:** 2026-07-30  
+ **Evidence map:** [`../research/claim-source-map-beyond-specification.md`](../research/claim-source-map-beyond-specification.md)  
+ **Adversarial review:** [`../research/adversarial-review-notes.md`](../research/adversarial-review-notes.md)
++**Source pinpoints:** [`../research/source-pinpoint-register.md`](../research/source-pinpoint-register.md)
++**Evaluation protocol:** [`../research/preregistration-evaluation-protocol.md`](../research/preregistration-evaluation-protocol.md)
+ 
+ ## Abstract
+ 
+-This working paper critiques an analytic limiting case of specification-driven development: the doctrine that a sufficiently complete human-authored specification should precede and principally govern software execution. The draft has not yet established a representative school that endorses this limiting case. It does not reject requirements, contracts, invariants, tests, interface descriptions, policies, formal models, or certification evidence. It asks whether specification completeness remains a sound control objective when persistent agent teams can investigate alternatives, discover constraints, and respond to execution evidence. Requirements-engineering literature already recognizes tacit, conflicting, and evolutionary knowledge, while formal-methods cases show that precise specifications can expose errors and establish selected properties under explicit assumptions. Bounded agent studies show that execution feedback can improve action without demonstrating persistent autonomous organizations. The paper therefore treats its agent-era claims as hypotheses. It proposes layered governance through living intent, executable boundaries, a reconciled technical blueprint, constrained action, runtime evidence, and independent gates. Provisional evaluation questions identify conditions under which the critique should be narrowed or rejected; operational falsifiers remain future preregistration work.
++This working paper critiques an analytic limiting case of specification-driven development: the doctrine that a sufficiently complete human-authored specification should precede and principally govern software execution. The draft has not yet established a representative school that endorses this limiting case. It does not reject requirements, contracts, invariants, tests, interface descriptions, policies, formal models, or certification evidence. It asks whether specification completeness remains a sound control objective when persistent agent teams can investigate alternatives, discover constraints, and respond to execution evidence. Requirements-engineering literature already recognizes tacit, conflicting, and evolutionary knowledge, while formal-methods cases show that precise specifications can expose errors and establish selected properties under explicit assumptions. Bounded agent studies show that execution feedback can improve action without demonstrating persistent autonomous organizations. The paper therefore treats its agent-era claims as hypotheses. It proposes layered governance through living intent, executable boundaries, a reconciled technical blueprint, constrained action, runtime evidence, and independent gates. A linked operational protocol compares complete-spec, strong iterative/spec-anchored, and layered living-governance conditions with protected outcomes and severe-tail rules. Task-specific numerical margins still require a timestamped Threshold Registry before confirmatory data collection.
+ 
+ ## 1. The target is a doctrine, not every specification
+ 
+@@ -185,9 +187,9 @@ FAA AC 20-115D, for example, recognizes DO-178C and related supplements as accep
+ 
+ This paper does not establish that specifications generally reduce quality; that SDD is uniform; that runtime evidence replaces contracts or assurance cases; that adaptive agent teams are reliable; that agents can discover contested human values; that regulated artifacts may be omitted; or that the proposed system is cheaper or safer. The literature map is purposive, not systematic. Agent evidence comes from bounded tasks and frequently depends on explicit tests or evaluators.
+ 
+-## 15. Evaluation and provisional rejection agenda
++## 15. Operational evaluation and rejection agenda
+ 
+-These are evaluation questions and potential weakeners, not yet preregistered falsifiers. “Completeness,” “disproportionate delay,” “superior assurance,” task classes, minimum effect sizes, observation periods, severe-tail treatment, and decision thresholds must be operationalized before testing.
++The repository's [operational preregistration and evaluation protocol](../research/preregistration-evaluation-protocol.md) now defines `CS` complete-spec, `IS` strong iterative/spec-anchored, and `LG` layered living-governance treatments; verified completeness dimensions; professional and system populations; T1–T4 task strata; discovery adjudication; protected outcomes; metric formulas; randomization; observation periods; severe-tail suspension; and claim-level retain/narrow/reject decisions. It requires a pre-data Threshold Registry for every claim × stratum × metric. Because task-specific numerical margins and samples are not yet frozen, this is an operational protocol but not a completed empirical preregistration.
+ 
+ - **BS1 — Prior completeness:** weaken if increasing verified completeness consistently improves risk-adjusted outcomes without disproportionate delay.
+ - **BS2 — Discovery:** weaken if supposed emergent discoveries are mostly foreseeable omissions that competent specification work captures.
+@@ -196,7 +198,7 @@ These are evaluation questions and potential weakeners, not yet preregistered fa
+ - **BS5 — Layered alternative:** reject where it increases unauthorized drift, security failure, inconsistency, cost, or recovery time.
+ - **BS6 — High-assurance boundary:** retain strong specification-first methods where they yield superior assurance; weaken that boundary only if adaptive alternatives match assurance with less effort.
+ 
+-Matched studies should measure quality, escaped defects, ambiguity resolution, rework, decision latency, human effort, security events, traceability, unauthorized drift, total cost, and recovery. They should compare complete-spec, strong iterative/spec-anchored, and layered living-governance conditions.
++The layered alternative is retained for a registered stratum only if it is noninferior on every protected outcome and improves a designated adaptation, traceability, recovery, or cost measure by the frozen minimum consequential effect against both `CS` and `IS`. It is rejected where unauthorized drift, security failure, inconsistency, severe tails, cost, or recovery breaches a frozen margin. Its novelty claim is rejected if blinded assessors cannot distinguish it operationally from strong evolving-spec practice. High-assurance conclusions remain domain- and obligation-specific.
+ 
+ ## 16. Conclusion
+ 
+diff --git a/research/claim-source-map-agent-first.md b/research/claim-source-map-agent-first.md
+index 44f3bc5..abdefc6 100644
+--- a/research/claim-source-map-agent-first.md
++++ b/research/claim-source-map-agent-first.md
+@@ -1,7 +1,9 @@
+ # Claim-to-Source Map: Agent-First, Human-Second
+ 
+ **Version and access date:** 2026-07-30  
+-**Status:** Working evidence map; not a systematic review; not peer reviewed. This map does not yet satisfy the repository drafting gate's requirement for a quotation or page/table/clause pinpoint for every source. It is adequate for internal drafting only, not scholarly release.
++**Status:** Working evidence map; not a systematic review; not peer reviewed. Exact quotation/page/table/clause records are maintained in the [primary-source pinpoint register](./source-pinpoint-register.md). Pinpoints are verified for 13 of 14 distinct entries; AF-S11 remains blocked for inaccessible substantive full text, and AF-S4 retains a dynamic-source qualification. This remains an internal draft, not a release clearance.
++
++**Evaluation control:** The [operational preregistration and evaluation protocol](./preregistration-evaluation-protocol.md) defines populations, comparators, metrics, thresholds, observation periods, severe-tail rules, and claim-level decisions for AF1–AF6. Numerical threshold fields remain to be frozen for each confirmatory task stratum before data collection.
+ 
+ ## Use rule
+ 
+@@ -31,7 +33,7 @@
+ | ID | Status | Epistemic label and bounded claim | Primary source | Scope / prohibited overreach |
+ |---|---|---|---|---|
+ | AF-S10 | `PASS/QUALIFY` | `EVIDENCE` Indirect prompt injection is an architectural attack class in which attacker-controlled content can influence an LLM-integrated application and, where tools or privileges exist, induce consequential actions. | Greshake et al., [DOI](https://doi.org/10.1145/3605764.3623985), [arXiv](https://arxiv.org/abs/2302.12173) | Threat existence passes; current prevalence and universal exploitability do not. |
+-| AF-S11 | `QUALIFY` | `EVIDENCE` Simplex separates an advanced controller from a simpler safety controller and transfers control when safety conditions require it. | Seto et al., [DOI](https://doi.org/10.1109/ACC.1998.703255) | Control-system evidence; transfer to software-agent release or operations is an `INFORMED HYPOTHESIS`. |
++| AF-S11 | `BLOCKED` | The familiar Simplex controller-separation description is not release-admissible from this map until the original substantive text is inspected. | Seto et al., [DOI](https://doi.org/10.1109/ACC.1998.703255); pinpoint register AF-S11 | Publisher metadata was verified, but no exact substantive quotation was accessible. Transfer to software-agent release or operations would remain an `INFORMED HYPOTHESIS` even after source verification. |
+ | AF-S12 | `PASS` | `EVIDENCE` NIST SSDF 1.1 recommends protected environments, release integrity, provenance, change tracking, security testing, and vulnerability response. | Souppaya, Scarfone, and Dodson, [DOI](https://doi.org/10.6028/NIST.SP.800-218), [NIST](https://csrc.nist.gov/pubs/sp/800/218/final) | Voluntary, outcome-oriented guidance; no human-only authorship rule and no guarantee of security. |
+ | AF-S13 | `QUALIFY` | `EVIDENCE` OpenInference specifies OpenTelemetry-compatible conventions for observable LLM, agent, tool, retrieval, message, output, and related spans. | [Specification](https://arize-ai.github.io/openinference/spec/), [inspected commit](https://github.com/Arize-ai/openinference/tree/a1392c50d2d5b20fb805c195fb6006c80d5a6106/spec) | Instrumented/exposed data only; not complete reasoning, provenance, or assurance. |
+ | AF-S14 | `PASS/FAIL` | `EVIDENCE` SLSA v1.2 provenance describes where, when, and how an artifact was produced. | [SLSA provenance v1.2](https://slsa.dev/spec/v1.2/provenance) | Pass for artifact provenance; fail as proof of semantic correctness or safe behavior. |
+diff --git a/research/claim-source-map-beyond-specification.md b/research/claim-source-map-beyond-specification.md
+index 9cc4609..c7c2b11 100644
+--- a/research/claim-source-map-beyond-specification.md
++++ b/research/claim-source-map-beyond-specification.md
+@@ -1,7 +1,9 @@
+ # Claim-to-Source Map: Beyond the Specification
+ 
+ **Version and access date:** 2026-07-30  
+-**Status:** Working evidence map; not a systematic review; not peer reviewed. This map does not yet satisfy the repository drafting gate's requirement for a quotation or page/table/clause pinpoint for every source. It is adequate for internal drafting only, not scholarly release.
++**Status:** Working evidence map; not a systematic review; not peer reviewed. Exact quotation/page/table/clause records are maintained in the [primary-source pinpoint register](./source-pinpoint-register.md). Pinpoints are verified for 14 of 15 entries; BS-S12 remains blocked for inaccessible substantive full text, and BS-S7 retains a dynamic-source qualification. This remains an internal draft, not a release clearance.
++
++**Evaluation control:** The [operational preregistration and evaluation protocol](./preregistration-evaluation-protocol.md) defines populations, comparators, metrics, thresholds, observation periods, severe-tail rules, and claim-level decisions for BS1–BS6. Numerical threshold fields remain to be frozen for each confirmatory task stratum before data collection.
+ 
+ ## Target definition
+ 
+@@ -17,7 +19,7 @@ This map does **not** attack requirements engineering, contracts, tests, formal
+ | BS-S4 | `PASS` | `EVIDENCE` The seL4 work established machine-checked refinement from an abstract specification to an 8,700-line C microkernel under stated assumptions and exclusions. | Klein et al., [DOI](https://doi.org/10.1145/1629575.1629596), [primary paper](https://trustworthy.systems/publications/nicta_full_text/1852.pdf) | Exceptional high-assurance system; conformance to a model is not proof that the model contains every desired real-world property. |
+ | BS-S5 | `QUALIFY` | `EVIDENCE` AWS engineers reported TLA+ model checking exposed subtle design errors and supported safer optimization across ten internally described systems. | Newcombe et al., [DOI](https://doi.org/10.1145/2699417), [author manuscript](https://lamport.azurewebsites.net/tla/formal-methods-amazon.pdf) | First-party industrial report; models critical algorithms, not complete products. |
+ | BS-S6 | `QUALIFY` | `EVIDENCE` FAA AC 20-115D recognizes DO-178C and supplements, including DO-333, as acceptable but not exclusive means of compliance. | [FAA AC 20-115D](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_20-115D.pdf) | Do not call DO-178C a universally binding regulation; detailed obligations require licensed text and applicability analysis. |
+-| BS-S7 | `QUALIFY` | `EVIDENCE` Well-specified, independently scored tasks make agent evaluation tractable. | [METR time horizons](https://metr.org/time-horizons/) | The suite’s cleanliness is a measurement advantage and also a transfer limitation; it supports evaluation oracles, not complete product specification. |
++| BS-S7 | `QUALIFY` | `EVIDENCE` METR describes its current tasks as self-contained and well-specified, with clear success criteria that can be automatically evaluated. | [METR time horizons](https://metr.org/time-horizons/), dynamic page accessed 2026-07-30; pinpoint register BS-S7 | The suite’s cleanliness is a measurement advantage and a transfer limitation. “Evaluation tractability” is an inference; the source does not say “independently scored.” An immutable official snapshot remains required for release-stable citation. |
+ 
+ ## Evidence against a strong complete-spec doctrine
+ 
+@@ -27,14 +29,14 @@ This map does **not** attack requirements engineering, contracts, tests, formal
+ | BS-S9 | `PASS` | `EVIDENCE` Stakeholder goals can be tacit, distributed, conflicting, and changed by the system itself, making requirements work lifecycle-wide rather than one-time capture. | Nuseibeh and Easterbrook, [DOI](https://doi.org/10.1145/336512.336523) | Conceptual synthesis; not a quantified process comparison. |
+ | BS-S10 | `PASS` | `EVIDENCE` In a survey of 228 companies in ten countries, respondents frequently reported incomplete/hidden requirements, communication flaws, moving targets, and underspecification among important RE problems. | Méndez Fernández et al., [DOI](https://doi.org/10.1007/s10664-016-9451-7), [preprint](https://arxiv.org/abs/1611.10288) | Reported practitioner experience, heterogeneous sample, no causal proof that an adaptive method solves these problems. |
+ | BS-S11 | `PASS` | `EVIDENCE` Royce’s 1970 paper called the straightforward sequential implementation risky and advocated feedback and an early pilot; it was not an endorsement of naïve one-pass waterfall. | Royce, [primary PDF](https://www.cs.umd.edu/class/spring2003/cmsc838p/Process/waterfall.pdf) | Historical correction, not agent-era evidence. |
+-| BS-S12 | `QUALIFY` | `EVIDENCE` Continuing change and increasing complexity were observed in evolving E-type software systems. | Lehman, [DOI](https://doi.org/10.1109/PROC.1980.11805) | Historical statistical abstractions, not physical laws or a universal process prescription. |
++| BS-S12 | `BLOCKED` | The conventional continuing-change/increasing-complexity summary is not release-admissible from this map until the original substantive text is inspected. | Lehman, [DOI](https://doi.org/10.1109/PROC.1980.11805); pinpoint register BS-S12 | Publisher metadata was verified, but no exact source quotation/page/table was accessible. Do not treat “laws” as physical laws or universal process prescriptions. |
+ | BS-S13 | `QUALIFY` | `EVIDENCE` SWE-agent’s results and ablations show that bounded repository agents act through iterative environment feedback and that interface design can affect success. | Yang et al., [arXiv](https://arxiv.org/abs/2405.15793) | Does not compare living versus complete specifications or establish enterprise autonomy. |
+ | BS-S14 | `QUALIFY` | `EVIDENCE` Reflexion used feedback and stored reflection to improve later attempts on bounded tasks. | Shinn et al., [NeurIPS paper](https://proceedings.neurips.cc/paper_files/paper/2023/file/1b44b878bb782e6954cd888628510e90-Paper-Conference.pdf) | Bounded benchmarks, feedback-dependent, no formal guarantee or persistent organization. |
+ | BS-S15 | `QUALIFY` | `EVIDENCE` AgentCoder separated programmer, test-designer, and test-executor roles and iterated with generated tests on code-snippet benchmarks. | Huang et al., [arXiv](https://arxiv.org/abs/2312.13010) | Preprint; HumanEval/MBPP; no long-running repository, deployment, or changing stakeholders. |
+ 
+ ## Argument bridge
+ 
+-1. `EVIDENCE`: Requirements knowledge can be incomplete, tacit, conflicting, and evolutionary (BS-S8–S12).
++1. `EVIDENCE`: Requirements knowledge can be incomplete, tacit, conflicting, and evolutionary (BS-S8–S11). BS-S12 remains blocked and is not used in this premise.
+ 2. `EVIDENCE`: Explicit contracts and formal models can expose errors and establish selected properties under assumptions (BS-S1–S7).
+ 3. `EVIDENCE`: Bounded systems show distinct mechanisms: SWE-agent revises actions within an environment; Reflexion stores textual reflections across attempts; AgentCoder, an unreviewed preprint, iterates against generated tests on code snippets. None establishes durable organizational learning or independent assurance (BS-S13–S15).
+ 4. `INFORMED HYPOTHESIS`: When agent investigation and execution outrun human maintenance of a comprehensive document, a frozen human-authored specification may become stale or costly as the primary controller.
