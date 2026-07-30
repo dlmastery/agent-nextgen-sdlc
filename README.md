@@ -42,6 +42,8 @@ Three things, in order of how much they matter.
 
 1. **Making the ladder placeable.** Twelve discriminating tests — observable, runnable checks — so a reader can place a real system instead of accepting its self-description. Most systems claiming L4 test as L2 with a multi-agent diagram, and the tests say which observations reveal that.
 2. **Stating the net-negative thesis at full strength and specifying what would refute it.** Matched arms differing only in axis B, blind to source, matched money rather than matched time, best instrument on both sides, measured on downstream defects, incidents, complexity growth, wall-clock and human-minutes. **That experiment has never been run by anyone.** Naming the refuting result is what separates this from advocacy.
+**Prior art, conceded up front:** the six-rung sequence is not original — five-level collaborative-AI hierarchies ending in a creative or synergistic rung were published in 2023 and again in 2026. What is new is the set of discriminating tests, the harness-synthesis criterion, and the composition of quality, accountability and emergence into the ladder itself. Section 13 of the ladder paper states this in detail and dates the synthesis honestly.
+
 3. **Separating three things the human-AI teaming literature routinely bundles** — quality, accountability, emergence. If the model is better at taste and engineering, human-in-the-loop is an accountability mechanism and an emergence mechanism, and as a quality mechanism it is negative. That separation is the repository's contribution, and it changes what every human touchpoint should be built to do.
 
 **The unit of autonomy is the whole SDLC** — discovery, architecture, build, test, security, release, operations, evolution — not a task inside it. A system that researches requirements but is handed an architecture is L2 wearing an L4 badge.
@@ -79,7 +81,9 @@ The [capability scan of 2026-07-30](./research/2026-07-30-mining-and-capability-
 
 **Contested and weak.** Randomised developer-throughput evidence contradicts itself across nine months — a 19% slowdown measured in 2025 became an 18% speedup measured into 2026, both confidence intervals crossing zero, the authors calling it *"very weak evidence"* [P]. The most-cited number in this debate describes 2025 tooling and was superseded by its own authors.
 
-**Against the thesis, and reported at full strength.** The largest and freshest human-versus-AI comparison available — 278,790 code review conversations across 300 projects, March 2026 [P] — finds AI suggestions adopted at lower rates, over half of the unadopted ones incorrect or superseded, and **adopted AI suggestions producing significantly larger increases in code complexity and size.** Complexity inflation is measured from the merged code rather than from reviewer preference, so the grader-bias argument does not touch it. The repository has no answer to it; it has an experiment.
+**Against the thesis, and reported at full strength — the hardest fact first.** A 2026 frontier-model experiment (GPT-5, replicated on Claude Opus 4.5 and Gemini 3 Pro, 737 participants) found that across 15 rounds of iterative refinement, human-led guidance *improves* while AI-led guidance *degrades*, with a large effect by the final round [P], and that AI evaluators could not discriminate human-led from AI-led output where human evaluators clearly could. Its harness was fixed and minimal, its target was supplied rather than emergent, and its failure mechanism looks like a scaffolding failure — so it is evidence for the harness argument and against naive AI-led loops simultaneously. The repository states both halves, and treats the study's own design as a pre-specified falsification test it owes.
+
+**Also against the thesis.** The largest and freshest human-versus-AI comparison available — 278,790 code review conversations across 300 projects, March 2026 [P] — finds AI suggestions adopted at lower rates, over half of the unadopted ones incorrect or superseded, and **adopted AI suggestions producing significantly larger increases in code complexity and size.** Complexity inflation is measured from the merged code rather than from reviewer preference, so the grader-bias argument does not touch it. The repository has no answer to it; it has an experiment.
 
 **Not demonstrated.** On general professional deliverables, the last *independent* blind expert comparison was October 2025, and human deliverables were preferred 52.4% of the time. The figure that would establish the claim is a vendor number from March 2026 with no independent replication, and the independent instrument that could have replicated it dropped the human arm and switched to an LLM judge.
 
@@ -154,10 +158,11 @@ A paper's status does not determine the truth of its claims.
 The papers each end with a prioritised list of what they owe. The items that matter most, and that nobody has run:
 
 1. **The axis-B experiment.** Matched arms at Q0, Q1, Q2 and Q3 — same seed, same agent team, same harness — measured on downstream defect rate, incident rate, complexity growth, wall-clock and human-minutes. The central claim of the repository.
-2. **The yield of the human final check.** Inject graded defects into a finished deliverable; measure human detection rate at a fixed time budget against an adversarial agent reviewer at matched cost. If human detection is at or below the agent's, the final check is an accountability ritual rather than a quality gate.
-3. **Architecture and design head-to-heads.** Both are one missing arm away from existing: an architecture benchmark with 68 projects, a rubric and a failure taxonomy but no practising architect; a design-preference infrastructure with the protocol, the voters and the Elo machinery across 190+ countries but no human designer.
-4. **Taste-mining and judgment-mining accuracy,** against two baselines — majority class, and a colleague who knows the person.
-5. **Independent application of the twelve tests** to a sample of named systems, two raters, inter-rater agreement reported.
+2. **Re-run the published AI-led-guidance experiment with a synthesised harness** — research stage, transferable refinement strategy, externally-authored evaluator, debate between candidates — and test whether its negative across-round slope reverses. A human baseline already exists and the design is pre-specified. The cheapest direct falsification test the repository has.
+3. **The yield of the human final check.** Inject graded defects into a finished deliverable; measure human detection rate at a fixed time budget against an adversarial agent reviewer at matched cost. If human detection is at or below the agent's, the final check is an accountability ritual rather than a quality gate.
+4. **Architecture and design head-to-heads.** Both are one missing arm away from existing: an architecture benchmark with 68 projects, a rubric and a failure taxonomy but no practising architect; a design-preference infrastructure with the protocol, the voters and the Elo machinery across 190+ countries but no human designer.
+5. **Taste-mining and judgment-mining accuracy,** against two baselines — majority class, and a colleague who knows the person.
+6. **Independent application of the twelve tests** to a sample of named systems, two raters, inter-rater agreement reported.
 
 A methodological consequence of the thesis, stated rather than finessed: if humans are faulty judges of taste and engineering, then human-rated quality is a compromised primary endpoint. Primary endpoints must be behavioural and outcome-based; human preference ratings are secondary and explicitly flagged.
 
@@ -193,7 +198,9 @@ Capability without bounded authority, containment and runtime assurance is not a
 
 ## Research artifacts
 
-- [Mining and capability scan, 2026-07-30](./research/2026-07-30-mining-and-capability-scan.md) — the empirical base
+- [Mining and capability scan, 2026-07-30](./research/2026-07-30-mining-and-capability-scan.md) — the empirical base for the strong claim and the five mining classes
+- [The HAT literature and the sophistication ladder, 2026-07-30](./research/2026-hat-literature-and-the-ladder.md) — provenance audit of the frameworks the ladder leans on; issued ten corrections now applied in the ladder paper, including the withdrawal of a novelty claim
+- [2026 evidence for autonomous SDLC](./research/2026-evidence-for-autonomous-sdlc.md)
 - [Evidence admissibility ledger](./research/evidence-admissibility-ledger.md)
 - [Preliminary evidence audit](./research/preliminary-evidence-audit.md)
 - [Agent-First claim-to-source map](./research/claim-source-map-agent-first.md)
