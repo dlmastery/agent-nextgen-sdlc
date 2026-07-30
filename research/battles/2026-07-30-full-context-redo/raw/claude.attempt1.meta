@@ -1,0 +1,6 @@
+agent=claude
+attempt=1
+start=2026-07-30T03:14:42+00:00
+end=2026-07-30T03:28:58+00:00
+exit_code=0
+context_sha256=dcb415b61be7689c4a7e65369b655aa445f0fd32f2547ff14db12005e7ce12e1

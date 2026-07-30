@@ -1,0 +1,37 @@
+{
+  "policy": "exact historical originals remain in the local run; public copy redacts home path",
+  "files": [
+    {
+      "file": "codex.log",
+      "home_path_redactions": 18
+    },
+    {
+      "file": "agy.md",
+      "home_path_redactions": 14
+    },
+    {
+      "file": "codex.err",
+      "home_path_redactions": 42
+    },
+    {
+      "file": "manifest.json",
+      "home_path_redactions": 1
+    },
+    {
+      "file": "codex.attempt1.err",
+      "home_path_redactions": 2
+    },
+    {
+      "file": "agy-full-report.md",
+      "home_path_redactions": 1
+    },
+    {
+      "file": "brief.md",
+      "home_path_redactions": 1
+    },
+    {
+      "file": "codex.md",
+      "home_path_redactions": 18
+    }
+  ]
+}

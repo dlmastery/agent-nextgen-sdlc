@@ -1,0 +1,27 @@
+{
+  "claude": {
+    "payload_bytes": 172372,
+    "payload_sha256": "bec4d63c3a6a088ce634844c01b4013a678e280e0a5eac70b91f0c48a0d8e2f9",
+    "full_context_sha256": "dcb415b61be7689c4a7e65369b655aa445f0fd32f2547ff14db12005e7ce12e1"
+  },
+  "codex": {
+    "payload_bytes": 172474,
+    "payload_sha256": "5cad4ea4712cc806df4ff180827ae433b044d341348c07fe6c7c65afebabe2d8",
+    "full_context_sha256": "dcb415b61be7689c4a7e65369b655aa445f0fd32f2547ff14db12005e7ce12e1"
+  },
+  "grok": {
+    "payload_bytes": 172401,
+    "payload_sha256": "7db4e8c1a11dc67500cbda9c81f61ca9e7e788d708353b3c29a5324fcc3ed5a9",
+    "full_context_sha256": "dcb415b61be7689c4a7e65369b655aa445f0fd32f2547ff14db12005e7ce12e1"
+  },
+  "opencode": {
+    "payload_bytes": 172428,
+    "payload_sha256": "9425537266d3624ce58ec22229ef11fba32167c64222ebbc41795f4f43310302",
+    "full_context_sha256": "dcb415b61be7689c4a7e65369b655aa445f0fd32f2547ff14db12005e7ce12e1"
+  },
+  "antigravity": {
+    "payload_bytes": 172496,
+    "payload_sha256": "d9277c99cac3fbd8befd2ff8f70f0f88e96c0c91202e7a467629e421e95dc614",
+    "full_context_sha256": "dcb415b61be7689c4a7e65369b655aa445f0fd32f2547ff14db12005e7ce12e1"
+  }
+}

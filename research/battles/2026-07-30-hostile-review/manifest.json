@@ -1,0 +1,17 @@
+{
+  "run_id": "agent-nextgen-battle-20260730T002405Z",
+  "started_at": "2026-07-30T00:24:05Z",
+  "repository": "[REDACTED_HOME]/Desktop/agent-nextgen-sdlc",
+  "repository_state": "no commits; all files untracked; read-only battle",
+  "objective": "Hostile academic review of current thesis and planned/materialized papers",
+  "agents": ["claude", "codex", "grok", "opencode", "agy"],
+  "web_search_smoke_test": "passed for all five agents against official Crossref REST API docs",
+  "mutation_policy": "No repository edits, commits, staging, or cleanup",
+  "outputs": {
+    "claude": "claude.md",
+    "codex": "codex.md",
+    "grok": "grok.md",
+    "opencode": "opencode.md",
+    "agy": "agy.md"
+  }
+}

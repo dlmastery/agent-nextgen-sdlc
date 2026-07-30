@@ -1,0 +1,117 @@
+[
+  {
+    "agent": "claude",
+    "raw_file": "claude.attempt1.stdout.jsonl",
+    "raw_bytes": 647950,
+    "final_bytes": 76684,
+    "context_hash_present": true,
+    "required_headings_found": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "required_headings_count": 10,
+    "urls_count": 6,
+    "file_refs_count": 30,
+    "placeholder_like": false
+  },
+  {
+    "agent": "codex",
+    "raw_file": "codex.attempt1.stdout.jsonl",
+    "raw_bytes": 209600,
+    "final_bytes": 48075,
+    "context_hash_present": true,
+    "required_headings_found": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "required_headings_count": 10,
+    "urls_count": 3,
+    "file_refs_count": 37,
+    "placeholder_like": false
+  },
+  {
+    "agent": "grok",
+    "raw_file": "grok.attempt2.stdout.log",
+    "raw_bytes": 35541,
+    "final_bytes": 35541,
+    "context_hash_present": true,
+    "required_headings_found": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "required_headings_count": 10,
+    "urls_count": 1,
+    "file_refs_count": 1,
+    "placeholder_like": false
+  },
+  {
+    "agent": "opencode",
+    "raw_file": "opencode.attempt2.stdout.jsonl",
+    "raw_bytes": 451825,
+    "final_bytes": 46314,
+    "context_hash_present": true,
+    "required_headings_found": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "required_headings_count": 10,
+    "urls_count": 0,
+    "file_refs_count": 14,
+    "placeholder_like": false
+  },
+  {
+    "agent": "antigravity",
+    "raw_file": "antigravity.attempt2.stdout.log",
+    "raw_bytes": 54614,
+    "final_bytes": 54614,
+    "context_hash_present": true,
+    "required_headings_found": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "required_headings_count": 10,
+    "urls_count": 24,
+    "file_refs_count": 36,
+    "placeholder_like": false
+  }
+]

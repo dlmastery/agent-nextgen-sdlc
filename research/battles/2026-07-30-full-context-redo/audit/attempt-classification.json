@@ -1,0 +1,94 @@
+{
+  "run_id": "agent-nextgen-sdlc-battle-redo-20260730T030619Z",
+  "original_context_sha256": "dcb415b61be7689c4a7e65369b655aa445f0fd32f2547ff14db12005e7ce12e1",
+  "public_context_sha256": "7dd79989567ccfdcb85bedf13067ef477030a199ba44e18ea40544d291e0408d",
+  "snapshot_commit": "d8eb88808868572ef27d7342a2a8ba4fd010b4d5",
+  "source_head": "26b01c66c383a5fb61de741edc2bfb729ef7c973",
+  "contenders": {
+    "claude": {
+      "cli_version": "2.1.220",
+      "model": "claude-opus-5 (emitted)",
+      "adapter": "append-system-prompt-file",
+      "attempts": [
+        {
+          "attempt": 1,
+          "classification": "accepted",
+          "exit_code": 0
+        }
+      ]
+    },
+    "codex": {
+      "cli_version": "0.146.0",
+      "model": "not emitted",
+      "adapter": "stdin payload",
+      "attempts": [
+        {
+          "attempt": 1,
+          "classification": "accepted",
+          "exit_code": 0
+        }
+      ]
+    },
+    "grok": {
+      "cli_version": "0.2.114",
+      "model": "grok-4.5 (command pin)",
+      "adapter": "committed FULL_CONTEXT.md",
+      "attempts": [
+        {
+          "attempt": 1,
+          "classification": "execution failure",
+          "exit_code": 126,
+          "reason": "per-argument OS limit: Argument list too long"
+        },
+        {
+          "attempt": 2,
+          "classification": "accepted",
+          "exit_code": 0
+        }
+      ]
+    },
+    "opencode": {
+      "cli_version": "1.18.9",
+      "model": "not emitted",
+      "adapter": "native file attachment",
+      "attempts": [
+        {
+          "attempt": 1,
+          "classification": "invocation failure",
+          "exit_code": 1,
+          "reason": "variadic file flag consumed prompt as another file"
+        },
+        {
+          "attempt": 2,
+          "classification": "accepted",
+          "exit_code": 0
+        }
+      ]
+    },
+    "antigravity": {
+      "cli_version": "1.1.8",
+      "model": "not emitted",
+      "adapter": "committed FULL_CONTEXT.md",
+      "attempts": [
+        {
+          "attempt": 1,
+          "classification": "execution failure",
+          "exit_code": 126,
+          "reason": "per-argument OS limit: Argument list too long"
+        },
+        {
+          "attempt": 2,
+          "classification": "accepted",
+          "exit_code": 0
+        }
+      ]
+    }
+  },
+  "acceptance": {
+    "all_five_substantive": true,
+    "all_required_sections_each": true,
+    "all_reported_context_hash": true,
+    "all_isolated_worktrees_clean_after_run": true,
+    "source_checkout_unchanged_by_reviewers": true
+  }
+}
