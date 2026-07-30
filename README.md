@@ -25,19 +25,19 @@ The repository develops this thesis through research papers, conceptual models, 
 
 ## Thesis
 
-The next-generation SDLC will be agent-first and human-second in execution order, but not in moral or institutional authority.
+> `FRONTIER PROPOSITION` For specified task classes and risk tiers, a joint system in which agents lead bounded technical execution may improve selected delivery outcomes relative to defined alternatives, provided meaningful human authority, independent evidence, containment, recovery, governance, and protected-outcome constraints are demonstrated under a preregistered evaluation. Existing coding benchmarks and bounded human–AI studies do not establish reliable enterprise autonomy, universal superiority, or inevitable adoption.
 
 In this model:
 
 1. Humans establish intent, constraints, values, and risk tolerance.
 2. Agent teams translate that intent into architectures, plans, software, tests, deployments, security controls, and operational responses.
-3. Agents evaluate and revise one another through nested execution and assurance loops.
+3. Agents may evaluate and revise one another through nested execution and assurance loops; same-family or shared-context review remains dependent checking unless independence is engineered and measured.
 4. Humans intervene where product meaning, taste, private context, normative judgment, or unacceptable residual risk requires them.
 5. Runtime evidence feeds back into the system’s understanding of intent and into subsequent technical decisions.
 
 This is not a proposal to remove humans from software delivery. It is a proposal to stop treating the human-authored specification as the permanent center of the process.
 
-A static specification becomes increasingly inadequate when agent teams can discover constraints, negotiate tradeoffs, test alternatives, and respond to runtime conditions faster than a document can be rewritten. The replacement is not “no specification.” It is a continuous relationship among three changing objects:
+> `INFORMED HYPOTHESIS` For uncertain, reversible, and observable work, a static specification may become an inadequate primary controller when agent teams can discover constraints, test alternatives, and respond to runtime conditions faster than a document can be responsibly revised. The replacement is not “no specification.” It is a proposed continuous relationship among three changing objects:
 
 - **Living intent:** the current goals, constraints, priorities, prohibitions, and unresolved product judgments.
 - **Living blueprint:** the agents’ inspectable technical model of the system, including architecture, assumptions, interfaces, controls, tests, and deployment strategy.
@@ -61,7 +61,7 @@ This repository studies:
 - the limits of specification-driven development for frontier agent teams;
 - organizational and governance changes required by agent-led delivery.
 
-The repository uses **L5** and **partial-L6** as provisional shorthand for high-autonomy teaming arrangements. These labels do not imply an accepted industry standard unless a paper explicitly cites one. Each paper must define the autonomy, authority, supervision, persistence, and escalation properties it assigns to those terms.
+The repository avoids scalar **L5/L6** shorthand. High-autonomy arrangements are instead described by observable authority, persistence, supervision, escalation, containment, recovery, release, and residual-risk-acceptance properties.
 
 ### Out of scope
 
@@ -91,7 +91,7 @@ Both paths now contain working drafts. They are not peer reviewed and do not cla
 This paper develops the repository’s constructive thesis. It will examine:
 
 - the division of labor between agent execution and human authority;
-- nested L5 and partial-L6 teaming loops;
+- nested high-autonomy teaming loops with explicit authority and recovery boundaries;
 - technical delegation, peer review, adversarial checking, and escalation;
 - living intent, living blueprints, and runtime assurance;
 - how responsibility changes when implementation is no longer primarily human work;
@@ -102,7 +102,7 @@ This paper develops the repository’s constructive thesis. It will examine:
 
 This paper offers a deliberately severe academic critique of specification-driven development when applied to frontier agent teams.
 
-Its target is not the use of specifications in general. Precise contracts, invariants, tests, policies, and acceptance conditions remain necessary. The critique concerns the stronger doctrine that a sufficiently complete human-authored specification should precede and govern execution.
+Its target is not the use of specifications in general. Precise contracts, invariants, tests, policies, and acceptance conditions remain necessary. The strong complete-spec doctrine remains an analytic limiting case; a linked primary-source corpus supports the narrower real doctrine that a specification may remain the authoritative artifact from which implementation is generated, approved, regenerated, or judged.
 
 The paper will investigate whether that doctrine:
 
@@ -188,7 +188,7 @@ Acceptable support may include:
 
 An evidence label does not mean “proven in all settings.” The claim must remain no broader than its support.
 
-**Example**
+#### Evidence example
 
 > `EVIDENCE` In evaluation setting X, system Y completed Z% of the specified tasks under conditions C. `[CITATION FORTHCOMING]`
 
@@ -205,7 +205,7 @@ An informed hypothesis should state:
 - important assumptions;
 - what observation would strengthen or weaken it.
 
-**Example**
+#### Informed-hypothesis example
 
 > `INFORMED HYPOTHESIS` As agent execution becomes faster and more persistent, the cost of maintaining a complete human-authored specification may grow relative to the value it provides.
 
@@ -217,7 +217,7 @@ Use for a deliberately ambitious design claim or normative thesis that reaches b
 
 A frontier proposition may guide research, architecture, or experimentation, but readers should not interpret it as a description of current reliable capability.
 
-**Example**
+#### Frontier-proposition example
 
 > `FRONTIER PROPOSITION` Mature agent teams should hold primary responsibility for technical architecture, implementation, deployment, security operations, and incident response, subject to bounded authority and human control over normative decisions and residual risk.
 
@@ -358,6 +358,9 @@ Current research controls:
 - [Adversarial review notes](./research/adversarial-review-notes.md)
 - [Validation report](./research/validation-report.md)
 - [Evidence admissibility ledger](./research/evidence-admissibility-ledger.md)
+- [Primary-source pinpoint register](./research/source-pinpoint-register.md)
+- [Complete-specification doctrine corpus](./research/complete-spec-doctrine-corpus.md)
+- [Operational preregistration and evaluation protocol](./research/preregistration-evaluation-protocol.md)
 - [2026-07-30 hostile-review battle artifacts — superseded context-incomplete run](./research/battles/2026-07-30-hostile-review/README.md)
 - [2026-07-30 full-context five-CLI hostile-review redo](./research/battles/2026-07-30-full-context-redo/README.md)
 

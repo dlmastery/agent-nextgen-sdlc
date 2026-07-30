@@ -4,6 +4,8 @@
 **Status:** Working research control; not peer reviewed  
 **Scope:** `README.md`, `research/openalex-evidence.json`, and `research/evidence-admissibility-ledger.md`
 
+**Control status:** Superseded for current-draft decisions by the five-CLI audited synthesis, source-pinpoint register, doctrine corpus, operational protocol, and validation report. Preserved as an earlier-stage record.
+
 ## Bottom line
 
 The repository has a disciplined epistemic vocabulary and a useful editorial gate, but the preliminary retrieval artifact is not evidence and the central thesis is stronger than the available literature supports. Drafting can proceed only as a conditional conceptual argument and research agenda.
@@ -12,7 +14,7 @@ The repository has a disciplined epistemic vocabulary and a useful editorial gat
 
 | Artifact | Disposition | Reason | Required treatment |
 |---|---|---|---|
-| `README.md` | `QUALIFY` | Clear scope and labels, but its “will be agent-first” forecast lacks comparative evidence and operational thresholds. | Treat the operating model as a `FRONTIER PROPOSITION`; define authority and capability dimensions. |
+| `README.md` | `QUALIFY` | The categorical “will be agent-first” wording has been replaced by a conditional, falsifiable `FRONTIER PROPOSITION`; comparative evidence and frozen thresholds remain absent. | Preserve task/risk boundaries and working-draft status. |
 | `research/openalex-evidence.json` | `FAIL — NO EVIDENCE COLLECTED` | It contains seven HTTP 429 errors and zero works. | Preserve as a failed-retrieval record. Do not cite or describe it as a literature search result. |
 | `research/evidence-admissibility-ledger.md` | `PASS AS EDITORIAL CONTROL` | It usefully excludes overclaims and records transfer limits. | Do not cite it as scholarly evidence; link each paper claim to the original source. |
 

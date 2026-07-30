@@ -5,6 +5,8 @@
 **Status:** Working research control; not peer reviewed  
 **Purpose:** Prevent raw agent research, vendor claims, stale benchmark figures, and claim-adjacent citations from entering publication drafts without explicit qualification.
 
+**Control status:** Earlier-stage editorial ledger. Where wording conflicts, the five-CLI audited synthesis, source-pinpoint register, doctrine corpus, and operational protocol govern the current draft.
+
 ## Provenance
 
 This ledger consolidates two independent hostile citation audits:
@@ -83,7 +85,7 @@ Neither raw dossier is publication-ready. Future drafts must use the admissible 
 | LiveCodeBench | `ADMIT_WITH_LIMITS` | Time-segmented algorithmic evaluation addresses some contamination and overfitting risks in static coding benchmarks. | Not repository-scale maintenance evidence. |
 | SWE-bench Verified | `ADMIT_WITH_LIMITS` | Human filtering produced a 500-instance subset intended to reduce unsolvable or unreliable tasks. | Exclude the unsupported “18.5% defective” figure absent exact methodology and denominator. |
 | Devin 13.86% | `ADMIT_WITH_LIMITS` | Cognition reported 13.86% on a random 25% subset of original SWE-bench. | Dated vendor self-report on a noisy benchmark; not independently reproducible or current. |
-| METR Time Horizon 1.1 | `REPLACE_SOURCE` | Report model- and scaffold-specific 2026 estimates, confidence intervals, task-suite constraints, and METR’s warning that measurements above 16 hours are unreliable. | Never state a stable universal 10–20-hour frontier bound or infer a failure mechanism not measured by METR. |
+| METR Time Horizon 1.1 | `ADMIT_WITH_LIMITS` | Use immutable arXiv v4 wording: the horizon is relative to a domain, task distribution, model/scaffold, and baseliner skill/context and is harder to measure at longer horizons. | The exact live-page threshold is `DYNAMIC/EXCLUDE` from release-stable support. Never infer safe delegation time or an unmeasured failure mechanism. |
 
 ## B. Human factors and developer studies
 
@@ -94,6 +96,7 @@ Neither raw dossier is publication-ready. Future drafts must use the admissible 
 | Barke et al. | `ADMIT_WITH_LIMITS` | Copilot interaction alternated between acceleration and exploration; generated code could be harder to debug and interfaces could add cognitive load. | Does not test autonomous multi-file agents or quantify severe context-switching latency. |
 | Vaithilingam et al. | `ADMIT_WITH_LIMITS` | In a 24-person early-Copilot study, the tool did not necessarily improve task time or success, and participants had difficulty understanding and debugging suggestions. | Does not establish a universal comprehension tax. |
 | Copilot productivity RCT | `ADMIT_WITH_LIMITS` | In a randomized study of 95 professional programmers recruited through Upwork, Copilot users completed one bounded JavaScript HTTP-server task 55.8% faster. | Correct authors: Sida Peng, Eirini Kalliamvakou, Peter Cihon, Mert Demirer. No transfer to maintenance, security, quality, or autonomy. |
+| Experienced-maintainer productivity RCT | `ADMIT_WITH_LIMITS` | Becker et al. randomized AI availability across 246 tasks completed by 16 experienced open-source developers and reported 19% longer completion time with early-2025 AI tools despite expected speedups. | Mature repositories, experienced maintainers, February–June 2025 tools; no transfer to 2026 autonomous systems, greenfield work, or enterprise-wide productivity. |
 | Endsley situation awareness | `INFERENCE` | Situation-awareness theory motivates testing whether reviewers of agent-authored changes lose codebase awareness. | The 1995 theory did not study software agents and does not prove awareness erasure or catastrophic intervention failure. |
 | Parasuraman automation levels | `INFERENCE` | The taxonomy motivates separating information acquisition, analysis, decision selection, action implementation, and verification authority. | It is a design framework, not direct evidence that coding agents cause severe automation bias. |
 
