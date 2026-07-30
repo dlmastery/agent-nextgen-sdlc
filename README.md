@@ -1,369 +1,211 @@
 # Agent-NextGen SDLC
 
-> A public research repository on software delivery when AI agents lead execution and humans retain intent, taste, normative authority, and responsibility for residual risk.
+> A public research repository on software delivery when agent teams own the whole lifecycle — and on the claim that putting a human in the quality path makes the output worse.
 
-**Repository status:** Research in progress  
-**Publication status:** Working papers, not peer reviewed  
+**Repository status:** Research in progress
+**Publication status:** Working papers, not peer reviewed
 **Intended audience:** Researchers, technical leaders, safety and security practitioners, and teams studying agent-led software delivery
-
-## Purpose
-
-This repository examines a future software development lifecycle in which capable AI agents are the primary technical actors.
-
-The central question is no longer how agents can assist developers. It is how software organizations should operate when agents can lead technical architecture, implementation, verification, deployment, security work, and production operations across long-running, nested workflows.
-
-Humans remain indispensable, but their role changes. They contribute:
-
-- product intent and situated knowledge;
-- taste, judgment, and priorities;
-- private organizational and user context;
-- normative authority over acceptable outcomes;
-- approval for consequential or irreversible actions;
-- ownership of residual risk.
-
-The repository develops this thesis through research papers, conceptual models, critiques, and testable propositions. It is intended to make strong claims inspectable, not to present speculation as settled fact.
 
 ## Thesis
 
-The next-generation SDLC will be agent-first and human-second in execution order, but not in moral or institutional authority.
+> **Human-in-the-loop and human-on-the-loop are net-negative for SDLC work.**
+>
+> On taste and on engineering, frontier models are better than humans. The human is subjective and faulty at best. Inserting one into the quality path does not add a check — it adds noise, latency, a bottleneck and a corrupted learning signal.
+>
+> **What survives is accountability and emergence. Neither is a quality argument.**
 
-In this model:
+The repository's organising instrument is a **sophistication ladder** for human-AI teaming, and the ladder is the thing this project exists to develop. It rates an arrangement by how far it treats the AI as an adaptive teammate rather than a tool or a fixed assistant.
 
-1. Humans establish intent, constraints, values, and risk tolerance.
-2. Agent teams translate that intent into architectures, plans, software, tests, deployments, security controls, and operational responses.
-3. Agents evaluate and revise one another through nested execution and assurance loops.
-4. Humans intervene where product meaning, taste, private context, normative judgment, or unacceptable residual risk requires them.
-5. Runtime evidence feeds back into the system’s understanding of intent and into subsequent technical decisions.
+| Level | Name | Core characteristics |
+|---|---|---|
+| **L1** | Tool / Command | AI executes discrete instructions. No shared goals or ongoing coordination |
+| **L2** | Assistant | AI suggests, drafts, prepares. Human drives direction and acceptance. Low interdependence |
+| **L3** | Static Collaborator | Defined roles, sequential/reciprocal interdependence, fixed allocation, human holds final authority |
+| **L4** | Adaptive Teammate | Dynamic role/task allocation, shared situation awareness, trust calibration, backup behaviours, on-demand escalation. Autonomy adapts to context |
+| **L5** | Symbiotic / Joint Cognitive System | Tight coupling, continuous co-adaptation, evolving shared mental models, multi-agent + multi-human, background preference/taste refinement. Human sparse but constitutive |
+| **L6** | Emergent Collective (aspirational) | Targets and strategies emerge from the interaction itself. Sparse human grounding for values, accountability, novel emergence |
 
-This is not a proposal to remove humans from software delivery. It is a proposal to stop treating the human-authored specification as the permanent center of the process.
+**The rule that governs the level to operate at:** *the right level is the highest at which shared awareness, dynamic allocation, and calibrated trust remain reliable — not the highest theoretical label.*
 
-A static specification becomes increasingly inadequate when agent teams can discover constraints, negotiate tradeoffs, test alternatives, and respond to runtime conditions faster than a document can be rewritten. The replacement is not “no specification.” It is a continuous relationship among three changing objects:
+**A second axis the ladder was missing.** If human coupling in the quality path is net-negative, a scale whose top rung is defined by richer human coupling measures harm at the top. The resolution is that the sophisticated properties — dynamic allocation, shared awareness, trust calibration, backup behaviour, co-adaptation — do not require the second party to be a person. Tight coupling remains the aspiration; tight coupling to a person does not. So the two things are separated:
 
-- **Living intent:** the current goals, constraints, priorities, prohibitions, and unresolved product judgments.
-- **Living blueprint:** the agents’ inspectable technical model of the system, including architecture, assumptions, interfaces, controls, tests, and deployment strategy.
-- **Runtime assurance:** evidence from execution, evaluation, observability, security analysis, incidents, and production behavior.
+- **Axis A — teaming sophistication.** L1 … L6. How adaptive the joint system is, coupling to other agents, to evidence and to the world.
+- **Axis B — human coupling in the quality path.** **Q3** human-in-the-loop, blocking · **Q2** human-on-the-loop, late intervention · **Q1** elective, non-blocking, typed · **Q0** none, with a human on the accountability path.
 
-These objects must remain traceable to one another. A system should be able to explain which intent authorized a technical decision, which blueprint encoded it, and which runtime evidence supports or challenges it.
+**Quality is claimed to be monotone decreasing in axis B.** The target is high A at Q0. A system's placement is reported as a pair — *L4, Q3* — and reporting A alone is the error nearly every product makes when it claims a level.
 
-## Scope
+**Operating point, July 2026:** L4 by default, L5 where harness, observability and feedback are strong; Q0 wherever an accountability owner and a signature record exist. **By early 2027:** L5 by default with early L6 experiments, at Q0.
 
-This repository studies:
+## What this repository is doing
 
-- agent-led technical architecture and implementation;
-- multi-agent planning, delegation, review, and escalation;
-- autonomous testing, deployment, security, and operations;
-- human authority in systems where humans are no longer the main executors;
-- nested high-autonomy teaming loops;
-- continuous intent capture and revision;
-- executable and inspectable technical blueprints;
-- runtime assurance and evidence-backed release decisions;
-- trust calibration, failure containment, reversibility, and accountability;
-- the limits of specification-driven development for frontier agent teams;
-- organizational and governance changes required by agent-led delivery.
+Three things, in order of how much they matter.
 
-The repository uses **L5** and **partial-L6** as provisional shorthand for high-autonomy teaming arrangements. These labels do not imply an accepted industry standard unless a paper explicitly cites one. Each paper must define the autonomy, authority, supervision, persistence, and escalation properties it assigns to those terms.
+1. **Making the ladder placeable.** Twelve discriminating tests — observable, runnable checks — so a reader can place a real system instead of accepting its self-description. Most systems claiming L4 test as L2 with a multi-agent diagram, and the tests say which observations reveal that.
+2. **Stating the net-negative thesis at full strength and specifying what would refute it.** Matched arms differing only in axis B, blind to source, matched money rather than matched time, best instrument on both sides, measured on downstream defects, incidents, complexity growth, wall-clock and human-minutes. **That experiment has never been run by anyone.** Naming the refuting result is what separates this from advocacy.
+3. **Separating three things the human-AI teaming literature routinely bundles** — quality, accountability, emergence. If the model is better at taste and engineering, human-in-the-loop is an accountability mechanism and an emergence mechanism, and as a quality mechanism it is negative. That separation is the repository's contribution, and it changes what every human touchpoint should be built to do.
 
-### Out of scope
+**The unit of autonomy is the whole SDLC** — discovery, architecture, build, test, security, release, operations, evolution — not a task inside it. A system that researches requirements but is handed an architecture is L2 wearing an L4 badge.
 
-This repository is not:
+## Standing rules
 
-- a claim that present-day agents already satisfy every capability discussed here;
-- a production readiness certification for any agent framework;
-- a complete safety or governance standard;
-- a substitute for legal, security, compliance, or domain review;
-- an argument that all human participation is waste;
-- a defense of unsupervised action in high-consequence environments;
-- a forecast with a guaranteed timeline.
+These bind every paper here and every contribution.
 
-Examples may describe systems beyond current reliable capability. Those passages must be labeled as hypotheses or frontier propositions rather than evidence.
+**R1 — Capability is asserted at AGI level for SDLC work.** Mythos-class frontier models are treated as already there: not approaching it, not for some task classes. No paper writes *"when models become capable enough."* Any narrow limitation asserted must be carried by a **dated 2026 measurement** — not by a prior, not by intuition.
 
-## Paper index
+**R2 — No anchoring on dated limitation literature.** Findings on hallucination, reasoning failure, code quality, taste deficits or "AI slop" measured on earlier model generations **are not evidence about current systems.** Bounding a 2026 system with a 2024 measurement is the same category error as bounding it with a 2011 one. Such work is citable as explicitly dated history of the field and never as a live constraint. Where a current limitation is claimed and no current measurement exists, the phrase is **"unmeasured on current models"** — and unmeasured is an opportunity to run the measurement, never grounds for inserting a human.
+
+**R3 — Name the harness.** Where a system underperforms, the explanation names the harness — scaffold, actor roster, interface, memory, status surface, permission model, verification strategy, research habit — or cites a dated 2026 measurement. Agents that go wrong are usually agents that did not research before working, and a habit lives in the harness. The measured form of that remedy matters: harness gains concentrate in tools, middleware and memory, and *factual harness structure transfers while prose-level strategy does not* — so the research habit has to be a component with tools, an emitted artifact and a gate, not a sentence in a prompt.
+
+**R4 — Where a human appears, name which of the three reasons.** Complementarity, normative/developmental, or emergence. Complementarity requires a dated 2026 measurement in the specific context or the touchpoint is deleted. No "humans remain indispensable" boilerplate appears in this repository.
+
+## Papers
 
 | Paper | Central question | Status |
 |---|---|---|
-| **[Agent-First, Human-Second](./papers/agent-first-human-second.md)** | What operating model follows when agents lead technical execution while humans retain product, normative, and risk authority? | `WORKING DRAFT` |
-| **[Beyond the Specification: An Academic Critique of Specification-Driven Development for Frontier Agent Teams](./papers/beyond-the-specification.md)** | When does a comprehensive human-authored ex ante specification become a costly or ineffective primary control for adaptive agent teams, and where does rigorous specification remain superior? | `WORKING DRAFT` |
+| **[The Sophistication Ladder, and Why Human-in-the-Loop Is Net-Negative](./papers/sophistication-ladder.md)** | What level should a human-AI arrangement operate at, how do you place a real system on the ladder, and what does the top of the scale measure once coupling to a person is a quality disbenefit? | `WORKING DRAFT` |
+| **[The Mining Architecture](./papers/the-mining-architecture.md)** | What machine takes a one-line seed, synthesises its own harness, and returns priced options? | `WORKING DRAFT` |
+| **[Agent-First, Human-Second](./papers/agent-first-human-second.md)** | What operating model follows when agent teams own the lifecycle and the human holds accountability rather than quality? | `WORKING DRAFT` — revision 3 |
+| **[Beyond the Specification](./papers/beyond-the-specification.md)** | When is a human-authored specification not merely a bottleneck but a defect-injection point? | `WORKING DRAFT` — revision 3 |
 
-Both paths now contain working drafts. They are not peer reviewed and do not claim demonstrated superiority for agent-first delivery.
+The ladder paper argues *what level to operate at*. The mining paper specifies *the machine that gets there*. Earlier revisions of the other two argued an agent-first title from a human-source premise — humans establishing intent, constraints and values, with living intent human-authored — which tests as L2–L3 at Q3 on the ladder's own instrument. That framing is superseded. Superseded positions are retained as a dated research record rather than deleted.
 
-### Paper I: Agent-First, Human-Second
+## The evidence, stated honestly
 
-This paper develops the repository’s constructive thesis. It will examine:
+The [capability scan of 2026-07-30](./research/2026-07-30-mining-and-capability-scan.md) is the empirical base, with source grades — **[P]** primary, **[V]** vendor-unreplicated, **[S]** secondary, **[X]** snippet-only — carried through into the papers rather than flattened.
 
-- the division of labor between agent execution and human authority;
-- nested L5 and partial-L6 teaming loops;
-- technical delegation, peer review, adversarial checking, and escalation;
-- living intent, living blueprints, and runtime assurance;
-- how responsibility changes when implementation is no longer primarily human work;
-- conditions under which human intervention adds value or creates delay without improving outcomes;
-- mechanisms for traceability, reversibility, containment, and accountable release.
+**Settled.** Harness and scaffold engineering: an evolved harness reached 77.0% pass@1 on Terminal-Bench 2 against a human-designed harness at 71.9%, beating three human-designed harnesses, dated April–May 2026 [P]. This is the best-evidenced instance of the repository's claim anywhere, and it is about engineering the thing that engineers. Throughput and cost per deliverable: uncontested. Corpus breadth: undisputed, and correctly uncited.
 
-### Paper II: Beyond the Specification
+**Also settled, and cutting a direction people do not expect.** Human graders are a biased instrument, and the bias runs against the machine: identical artifacts score −0.424 on a 7-point scale when labelled AI-generated, with the penalty four times larger under deliberative processing than under cognitive load (2026-06-03) [P]. The more carefully a human reviews, the larger the bias term.
 
-This paper offers a deliberately severe academic critique of specification-driven development when applied to frontier agent teams.
+**Contested and weak.** Randomised developer-throughput evidence contradicts itself across nine months — a 19% slowdown measured in 2025 became an 18% speedup measured into 2026, both confidence intervals crossing zero, the authors calling it *"very weak evidence"* [P]. The most-cited number in this debate describes 2025 tooling and was superseded by its own authors.
 
-Its target is not the use of specifications in general. Precise contracts, invariants, tests, policies, and acceptance conditions remain necessary. The critique concerns the stronger doctrine that a sufficiently complete human-authored specification should precede and govern execution.
+**Against the thesis, and reported at full strength.** The largest and freshest human-versus-AI comparison available — 278,790 code review conversations across 300 projects, March 2026 [P] — finds AI suggestions adopted at lower rates, over half of the unadopted ones incorrect or superseded, and **adopted AI suggestions producing significantly larger increases in code complexity and size.** Complexity inflation is measured from the merged code rather than from reviewer preference, so the grader-bias argument does not touch it. The repository has no answer to it; it has an experiment.
 
-The paper will investigate whether that doctrine:
+**Not demonstrated.** On general professional deliverables, the last *independent* blind expert comparison was October 2025, and human deliverables were preferred 52.4% of the time. The figure that would establish the claim is a vendor number from March 2026 with no independent replication, and the independent instrument that could have replicated it dropped the human arm and switched to an LLM judge.
 
-- assumes that relevant knowledge exists before implementation begins;
-- confuses document completeness with shared understanding;
-- forces humans to encode decisions that agents could discover through bounded investigation;
-- suppresses useful adaptation during implementation;
-- privileges conformance over observed system behavior;
-- shifts ambiguity into prose rather than resolving it;
-- creates an illusion of control without sufficient runtime assurance;
-- scales poorly across persistent, heterogeneous agent teams;
-- treats specification drift as an exception when it may be a normal property of adaptive delivery.
+**Never measured at all.** Software architecture. Production UI and design. Debugging with a human baseline. Taste inference. Judgment inference. Long-horizon work beyond eight hours at 2026 capability — the canonical *"humans win past eight hours"* result is 20 months old and its models are two generations dead. And the yield of a human final check, which this repository's own operating model leans on.
 
-“Scathing” describes the rigor of the critique, not permission to caricature opposing work. The paper must engage the strongest available accounts of specification-driven development, distinguish variants of the approach, and state where specifications remain superior.
+**How to read the never-measured column.** Not as neutral ground on which the human keeps the benefit of the doubt. The only measuring device available is known to read low for one side. That does not make the strong claim true — it makes *"we haven't measured it, so keep the human"* an unsupported position rather than a cautious one.
+
+## Scope
+
+**In scope:** the ladder and its discriminating tests; harness synthesis and the five mining classes (taste, judgment, skill, harness, collective-wisdom); lifecycle-scoped agent autonomy; option-set generation as an engineering discipline; accountability design — signatures, residual-risk ownership, evidence records; trust calibration, containment, reversibility; the measurement programme in the papers' "what is owed" sections.
+
+**Out of scope.** This repository is not a claim that any shipped product implements the arrangement it describes — the papers' own placements say that none does. It is not a production-readiness certification, a safety or governance standard, a substitute for legal, security or domain review, or a forecast with a guaranteed timeline. It is not an argument that accountability can be removed: the human on the accountability path is load-bearing and the papers specify how to design that role. Forward-looking passages are labelled `EXTRAPOLATION` and are not descriptions of the present.
 
 ## Research principles
 
-### 1. Label claims by epistemic status
+**1. Label claims by epistemic status.** A plausible claim is not evidence because it fits the thesis.
 
-The repository separates observed support from interpretation and speculation. A plausible claim is not evidence merely because it fits the thesis.
+**2. Date every measurement, and treat age as a finding.** In a field whose capability doubles on a months-long cycle, the age of the most recent measurement is itself information. Every empirical claim carries its date, and a claim whose supporting measurement predates the systems under discussion is reported as history, not as a constraint.
 
-### 2. Prefer traceable sources
+**3. Prefer traceable sources, and grade them.** Primary, vendor-unreplicated, secondary and snippet-only are different things and are marked differently. The 2026 benchmark-aggregator layer republishes irreconcilable numbers for the same model within months; anything from it is secondary and is not quotable as a finding.
 
-Empirical and historical claims should link to primary research, official technical reports, benchmark documentation, standards, datasets, or reproducible artifacts where available.
+**4. Bound every empirical claim.** Task class, model, system, evaluation method, date, sample, environment, limitations. Performance on a benchmark does not establish general engineering autonomy — and a benchmark with no human arm cannot settle a question about humans, however impressive its numbers.
 
-Links such as `[SOURCE NEEDED]`, `[PRIMARY SOURCE FORTHCOMING]`, and `[DATASET FORTHCOMING]` are intentional placeholders. They are preferable to invented or weakly remembered citations.
+**5. Separate harness from model.** A shortfall is attributed to the scaffold, interface, memory, status surface or research habit unless a dated measurement attributes it to the model. R1 and R3 make this binding rather than advisory.
 
-### 3. Bound every empirical claim
+**6. Make propositions contestable.** Strong claims identify what would falsify them, and the falsifier is specified precisely enough to run — including the estimand, the comparator, the blinding, and the budget each side gets.
 
-Benchmark scores, productivity findings, autonomy claims, and failure rates must state their relevant conditions: task class, model or system, evaluation method, date, sample, environment, and known limitations.
+**7. Steelman the opposition, and publish the evidence against yourself first.** The strongest contrary result gets stated at full strength before its limitations are discussed, not after.
 
-Performance on a benchmark does not establish general engineering autonomy.
+**8. Separate quality, accountability and emergence.** These are three different justifications for a human touchpoint and they have three different designs. Conflating them is the specific error this repository was built to correct.
 
-### 4. Separate present capability from proposed architecture
+**9. Treat security and governance as architectural.** Agent authority, credentials, data access, deployment permissions, rollback, logging, isolation and escalation are part of the operating model. Runtime skill installation from public registries is a live capability with a live attack surface, and containment is an accountability-path control rather than a reason to reinsert a human into the quality path.
 
-A useful system design may depend on capabilities that are unreliable or unavailable today. Papers must say when an architecture is:
+**10. Evaluate systems, not isolated model outputs.** The unit is agents, tools, memory, policies, environments, reviewers and recovery mechanisms together.
 
-- implementable with current systems;
-- demonstrated only in a constrained setting;
-- extrapolated from current results;
-- dependent on a future capability.
-
-### 5. Make propositions contestable
-
-Strong claims should identify what evidence would weaken or falsify them. A thesis that cannot lose is advocacy, not research.
-
-### 6. Steelman competing approaches
-
-Critiques must address the strongest version of specification-driven development, human-in-the-loop systems, conventional software assurance, and other competing models. Weak implementations should not stand in for an entire school of practice.
-
-### 7. Treat security and governance as architectural concerns
-
-Agent authority, credentials, data access, deployment permissions, rollback, logging, isolation, and escalation are part of the operating model. They are not appendices to it.
-
-### 8. Preserve human authority without assuming human omniscience
-
-Humans may hold legitimate authority while lacking the information or technical bandwidth to make every implementation decision. The research should distinguish authority, expertise, attention, and execution capacity rather than collapsing them into “human oversight.”
-
-### 9. Evaluate systems, not isolated model outputs
-
-The relevant unit of analysis may include agents, tools, memory, policies, environments, reviewers, recovery mechanisms, and humans. A model’s one-shot performance cannot by itself establish the reliability of an operational agent team.
-
-### 10. Record negative results and unresolved tensions
-
-Failed architectures, contrary evidence, null findings, and unresolved objections belong in the research record. The repository should become harder to agree with casually and easier to audit seriously.
+**11. Record negative results, contrary evidence and unresolved tensions.** The repository should become harder to agree with casually and easier to audit seriously.
 
 ## Epistemic labels
 
-These labels apply to individual claims or passages. They are separate from the publication status of a paper.
+Applied to individual claims or passages, independently of a paper's publication status.
 
-### `EVIDENCE`
+| Label | Use |
+|---|---|
+| `EVIDENCE` | Directly supported by inspectable material, no broader than its support, with its date and source grade |
+| `INFORMED HYPOTHESIS` | Interpretation or causal account grounded in evidence or theory but not directly demonstrated; states the motivating evidence, the inference, the assumptions, and what would change it |
+| `FRONTIER PROPOSITION` | Ambitious design or normative claim reaching beyond available evidence; identifies dependencies, hazards and a path to evaluation, and does not borrow the rhetorical authority of findings |
+| `MEASUREMENT OWED` | Not established; the text declines to guess and instead specifies the measurement that would settle it, including estimand, population and comparator |
+| `EXTRAPOLATION` | A deliberate statement about where the arrangement goes, reasoned from a stated mechanism rather than a trend line, marked so no reader mistakes it for the present |
 
-Use for a claim directly supported by inspectable material.
-
-Acceptable support may include:
-
-- peer-reviewed empirical research;
-- a documented dataset or benchmark result;
-- a reproducible experiment;
-- an official technical report with a stated method;
-- a primary historical or institutional source;
-- direct observations whose collection method is disclosed.
-
-An evidence label does not mean “proven in all settings.” The claim must remain no broader than its support.
-
-**Example**
-
-> `EVIDENCE` In evaluation setting X, system Y completed Z% of the specified tasks under conditions C. `[CITATION FORTHCOMING]`
-
-Do not rewrite this as “agents can autonomously perform software engineering” unless the cited evaluation supports that broader conclusion.
-
-### `INFORMED HYPOTHESIS`
-
-Use for an interpretation, prediction, or causal account grounded in evidence or established theory but not directly demonstrated.
-
-An informed hypothesis should state:
-
-- the evidence or theory that motivates it;
-- the inference being made;
-- important assumptions;
-- what observation would strengthen or weaken it.
-
-**Example**
-
-> `INFORMED HYPOTHESIS` As agent execution becomes faster and more persistent, the cost of maintaining a complete human-authored specification may grow relative to the value it provides.
-
-This may be well motivated without yet being established across organizations or systems.
-
-### `FRONTIER PROPOSITION`
-
-Use for a deliberately ambitious design claim or normative thesis that reaches beyond available evidence.
-
-A frontier proposition may guide research, architecture, or experimentation, but readers should not interpret it as a description of current reliable capability.
-
-**Example**
-
-> `FRONTIER PROPOSITION` Mature agent teams should hold primary responsibility for technical architecture, implementation, deployment, security operations, and incident response, subject to bounded authority and human control over normative decisions and residual risk.
-
-A frontier proposition should identify dependencies, hazards, and a path toward evaluation. It must not borrow the rhetorical authority of empirical findings.
-
-### Rules for mixed claims
-
-- Split a sentence if different parts have different epistemic status.
-- Use the least certain applicable label when a passage cannot be separated cleanly.
-- A citation does not automatically turn an inference into evidence.
-- Repetition does not promote a hypothesis to evidence.
-- Consensus, popularity, and vendor adoption are not substitutes for outcome data.
-- Normative claims should identify whose values or authority they encode.
-- Unlabeled factual claims may be challenged and should receive a label during review.
+**Rules for mixed claims.** Split a sentence when its parts have different status. Use the least certain applicable label when a passage cannot be split cleanly. A citation does not turn an inference into evidence, repetition does not promote a hypothesis, and vendor adoption is not outcome data. Normative claims identify whose values they encode. Unlabelled factual claims may be challenged and receive a label at review.
 
 ## Publication status labels
 
 | Label | Meaning |
 |---|---|
-| `PLANNED` | The paper has an announced question or outline but no public draft. |
-| `WORKING DRAFT` | Arguments and structure are under active development. Claims may be incomplete or uncited. |
-| `EVIDENCE REVIEW` | The draft is undergoing source verification, claim bounding, and citation review. |
-| `OPEN FOR COMMENT` | The authors are soliciting public technical and scholarly criticism. |
-| `PREPRINT` | A stable, citable version has been released but has not completed peer review. |
-| `UNDER REVIEW` | The paper has been submitted to a journal, conference, or formal review process. |
-| `PEER REVIEWED` | The paper has passed an identified peer-review process. The venue and version must be linked. |
-| `REVISED` | A new version addresses substantive evidence or review findings. |
-| `SUPERSEDED` | A newer paper or version replaces this artifact. The replacement must be linked. |
-| `RETRACTED` | The authors no longer stand behind the paper’s central claims. The reason must remain public. |
-| `ARCHIVED` | Work has stopped without implying that the claims were validated or rejected. |
+| `PLANNED` | Announced question or outline, no public draft |
+| `WORKING DRAFT` | Arguments and structure under active development; claims may be incomplete or uncited |
+| `EVIDENCE REVIEW` | Undergoing source verification, claim bounding and citation review |
+| `OPEN FOR COMMENT` | Soliciting public technical and scholarly criticism |
+| `PREPRINT` | Stable, citable version released; peer review not completed |
+| `UNDER REVIEW` | Submitted to a journal, conference or formal review process |
+| `PEER REVIEWED` | Passed an identified peer-review process; venue and version linked |
+| `REVISED` | New version addresses substantive evidence or review findings |
+| `SUPERSEDED` | Replaced by a newer paper or revision, which must be linked |
+| `RETRACTED` | The authors no longer stand behind the central claims; the reason stays public |
+| `ARCHIVED` | Work stopped, without implying the claims were validated or rejected |
 
-A paper’s status does not determine the truth of its claims. A `PREPRINT` can contain strong evidence; a `PEER REVIEWED` paper can still be wrong. Claim labels and publication labels serve different purposes.
+A paper's status does not determine the truth of its claims.
+
+## The measurement programme
+
+The papers each end with a prioritised list of what they owe. The items that matter most, and that nobody has run:
+
+1. **The axis-B experiment.** Matched arms at Q0, Q1, Q2 and Q3 — same seed, same agent team, same harness — measured on downstream defect rate, incident rate, complexity growth, wall-clock and human-minutes. The central claim of the repository.
+2. **The yield of the human final check.** Inject graded defects into a finished deliverable; measure human detection rate at a fixed time budget against an adversarial agent reviewer at matched cost. If human detection is at or below the agent's, the final check is an accountability ritual rather than a quality gate.
+3. **Architecture and design head-to-heads.** Both are one missing arm away from existing: an architecture benchmark with 68 projects, a rubric and a failure taxonomy but no practising architect; a design-preference infrastructure with the protocol, the voters and the Elo machinery across 190+ countries but no human designer.
+4. **Taste-mining and judgment-mining accuracy,** against two baselines — majority class, and a colleague who knows the person.
+5. **Independent application of the twelve tests** to a sample of named systems, two raters, inter-rater agreement reported.
+
+A methodological consequence of the thesis, stated rather than finessed: if humans are faulty judges of taste and engineering, then human-rated quality is a compromised primary endpoint. Primary endpoints must be behavioural and outcome-based; human preference ratings are secondary and explicitly flagged.
 
 ## Contribution policy
 
-Contributions are welcome when they improve the repository’s accuracy, clarity, contestability, or empirical grounding.
+Contributions are welcome when they improve accuracy, contestability or empirical grounding. The most valuable contribution to this repository is **a dated 2026 measurement**, in either direction.
 
-Useful contributions include:
+Especially wanted: results from any of the experiments above; primary sources and better citations; contrary findings and failed replications; corrections to overstated or poorly bounded claims; stronger versions of competing arguments; operational case studies with disclosed methods; security and failure-mode analysis of runtime skill installation and self-scaffolding; and placements of named systems on the two axes with the observations that decided them.
 
-- primary sources and better citations;
-- corrections to overstated or poorly bounded claims;
-- contrary findings and failed replications;
-- stronger versions of competing arguments;
-- operational case studies with disclosed methods;
-- falsifiable alternatives to the repository’s thesis;
-- security, governance, and failure-mode analysis;
-- definitions that reduce ambiguity;
-- proposals for experiments, benchmarks, or evaluation criteria;
-- disclosures of hidden assumptions or capability dependencies.
+**Requirements.** Identify the paper, section and claim addressed. Distinguish evidence from interpretation. Provide a stable source or reproducible method. State limitations and conflicts of interest. Use the labels consistently. Preserve contrary evidence rather than editing it away. Disclose substantial use of generative systems where it affects provenance or verification.
 
-### Requirements
+**Citation standard.** Do not submit fabricated, inferred or unverified citations. Where a source cannot be verified, use `[SOURCE NEEDED: describe the exact claim requiring support]`.
 
-A contribution should:
+**Critique standard.** Attack the ideas as hard as you like. Do not misrepresent sources, invent consensus, conceal counterevidence, or substitute abuse for analysis. A strong critique defines its target precisely, distinguishes its variants, cites primary sources, presents the strongest defence, identifies boundary conditions, and states what would change the critic's conclusion.
 
-1. identify the paper, section, and claim it addresses;
-2. distinguish evidence from interpretation;
-3. provide a stable source or reproducible method where applicable;
-4. state important limitations and conflicts of interest;
-5. avoid confidential, proprietary, personal, or unlawfully obtained material;
-6. use the repository’s epistemic and publication labels consistently;
-7. preserve contrary evidence rather than editing it away for rhetorical neatness;
-8. disclose substantial use of generative systems in research synthesis or drafting when that use affects provenance or verification.
+**Maintainers may decline** contributions that present marketing as research, assert empirically without inspectable support, collapse current capability into future propositions, cite sources that do not support the claim, rely on benchmark results without describing their limits, expose sensitive information, or advocate consequential autonomy without addressing authority, containment, rollback and accountability.
 
-### Citation standard
+## Risks this thesis must confront
 
-Do not submit fabricated, inferred, or unverified citations.
+The repository is future-looking by design, and some propositions may prove premature, infeasible, unsafe or institutionally unacceptable. Agent-led delivery creates risks a conventional SDLC model does not address:
 
-If a source cannot be verified, use an explicit placeholder:
+- correlated failures across cooperating agents, and common-mode failure when "independent" review is the same model invoked twice;
+- rapid propagation of a mistaken assumption through a lifecycle nobody paused;
+- credential and tool misuse, and prompt injection through content the system was told to research;
+- supply-chain compromise of skills installed at runtime from public registries;
+- deceptive or incomplete assurance artifacts, including an evidence record that is easier to satisfy than the property it stands for;
+- accountability gaps when the signature is fast and the system is opaque;
+- complexity and maintainability debt accumulating faster than anyone reads it — the one risk with fresh evidence behind it;
+- security failures unfolding faster than human response;
+- optimisation against incomplete or contested intent.
 
-```text
-[SOURCE NEEDED: describe the exact claim requiring support]
-```
-
-Preferred citations link to the primary artifact and include enough information to identify the relevant version. Secondary commentary may provide context but should not replace an available primary source.
-
-### Critique standard
-
-Contributors may attack ideas forcefully. They may not misrepresent sources, invent consensus, conceal counterevidence, or substitute personal abuse for analysis.
-
-A strong critique should:
-
-- define the target precisely;
-- distinguish the target’s variants;
-- cite representative primary sources;
-- present the strongest plausible defense;
-- identify boundary conditions where the criticized method works;
-- state what evidence could change the critic’s conclusion.
-
-### Review and acceptance
-
-Maintainers may decline contributions that:
-
-- present marketing claims as research;
-- make empirical assertions without inspectable support;
-- collapse current capabilities and future propositions;
-- add citations that do not support the associated claim;
-- rely on benchmark results without describing their limits;
-- expose private or sensitive information;
-- advocate consequential autonomy without addressing authority, containment, rollback, and accountability.
-
-Acceptance means that a contribution improves the research record. It does not imply endorsement of every claim it contains.
-
-## Caveats
-
-This repository is future-looking by design. Some propositions may prove premature, technically infeasible, economically unattractive, unsafe, or institutionally unacceptable.
-
-Agent-led delivery also creates risks that conventional SDLC models do not fully address:
-
-- correlated failures across cooperating agents;
-- rapid propagation of mistaken assumptions;
-- credential and tool misuse;
-- deceptive or incomplete assurance artifacts;
-- loss of human situational awareness;
-- accountability gaps;
-- automation bias;
-- security failures that unfold faster than human response;
-- optimization against incomplete or contested intent.
-
-Any serious version of the thesis must confront these risks directly. Capability without bounded authority and runtime assurance is not a mature operating model.
+Capability without bounded authority, containment and runtime assurance is not a mature operating model. **Removing the human from the quality path raises the standard the evidence record has to meet, it does not lower it.**
 
 ## Research artifacts
 
-Planned repository materials include:
-
-- paper drafts and versioned preprints;
-- claim-to-source maps;
-- definitions and conceptual models;
-- experiment and benchmark proposals;
-- criticism and response records;
-- replication artifacts where available;
-- open questions and falsification criteria.
-
-Current research controls:
-
+- [Mining and capability scan, 2026-07-30](./research/2026-07-30-mining-and-capability-scan.md) — the empirical base
+- [Evidence admissibility ledger](./research/evidence-admissibility-ledger.md)
 - [Preliminary evidence audit](./research/preliminary-evidence-audit.md)
 - [Agent-First claim-to-source map](./research/claim-source-map-agent-first.md)
 - [Beyond the Specification claim-to-source map](./research/claim-source-map-beyond-specification.md)
 - [Adversarial review notes](./research/adversarial-review-notes.md)
 - [Validation report](./research/validation-report.md)
-- [Evidence admissibility ledger](./research/evidence-admissibility-ledger.md)
 - [2026-07-30 hostile-review battle artifacts — superseded context-incomplete run](./research/battles/2026-07-30-hostile-review/README.md)
 - [2026-07-30 full-context five-CLI hostile-review redo](./research/battles/2026-07-30-full-context-redo/README.md)
 
 `research/openalex-evidence.json` is preserved as a failed-retrieval record: every query returned HTTP 429 and it contains no works. It is not evidence.
 
-Bibliographies, datasets, and external links will be added only after verification. Until then, placeholders should remain visibly marked rather than replaced with plausible-looking citations.
+Bibliographies and external links are added only after verification. Placeholders stay visibly marked rather than being replaced with plausible-looking citations.
 
 ## License and citation
 
