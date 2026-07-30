@@ -27,7 +27,7 @@ This paper uses the repository's claim labels — `EVIDENCE`, `INFORMED HYPOTHES
 
 > `EXTRAPOLATION` — a deliberate statement about where the arrangement goes, reasoned from a stated mechanism rather than from a trend line, and marked so that no reader mistakes it for a description of the present.
 
-Four standing rules apply throughout, and to this repository generally.
+Five standing rules apply throughout, and to this repository generally.
 
 **R1 — Capability is asserted at AGI level for SDLC work.** Mythos-class frontier models are treated as already at that level for software delivery: not approaching it, not for some task classes. This paper never writes "when models become capable enough." Any narrow limitation asserted anywhere in this repository must be carried by a **dated 2026 measurement** — not by a prior, not by intuition, not by a finding from an earlier model generation.
 
@@ -37,7 +37,9 @@ Four standing rules apply throughout, and to this repository generally.
 
 > `EVIDENCE` R3's remedy has a measured shape, and it is not the obvious one. AHE reports that harness gains concentrate in tools, middleware and long-term memory, and that **"factual harness structure transfers while prose-level strategy does not"** (arXiv 2604.25850, 2026-04-28/05-18) [P], as recorded in the [capability scan §3](../research/2026-07-30-mining-and-capability-scan.md). Writing *research before you work* into a system prompt is precisely the prose-level form that the evidence says does not transfer. **The research habit has to be a component** — a phase with tools, an artifact it must emit, and a gate that fails without it. Everywhere this paper says "the blocker is the harness," that is what it means.
 
-**R4 — Placements are architectural readings, not audited scores.** Section 4 places named systems using the tests in Section 3, from public architecture as of 2026-07-30. No independent party has run these tests. That is itself a finding, and it is the first item in Section 11.
+**R4 — Where a human appears, name which of the three reasons.** Complementarity, normative/developmental, or emergence (Section 8). Complementarity requires a dated 2026 measurement in the specific context or the touchpoint is deleted. No "humans remain indispensable" boilerplate appears in this repository.
+
+**R5 — Placements are architectural readings, not audited scores.** Section 4 places named systems using the tests in Section 3, from public architecture as of 2026-07-30. No independent party has run these tests. That is itself a finding, and it is the first item in Section 11.
 
 A note on human-factors literature. R2 governs claims about *models*. Findings about how *human supervisors* behave under automation are a different corpus, they are not model-capability claims, and this paper uses them where relevant — labelled `INFERENCE`, because they were developed outside agent-led software delivery and direct measurement in this setting is owed.
 
@@ -254,7 +256,7 @@ Observations 1, 2, 6, 8 and 9 are the frequent ones. All five are harness proper
 
 ## 4. Placing real systems
 
-Placements apply Section 3 to public architecture as of 2026-07-30. They are architectural readings by one author, not audited scores (R4). Placements are reported as **(A, Q)** pairs. Empirical questions about mining and self-scaffolding harnesses are resolved against the [capability scan](../research/2026-07-30-mining-and-capability-scan.md) of 2026-07-30.
+Placements apply Section 3 to public architecture as of 2026-07-30. They are architectural readings by one author, not audited scores (R5). Placements are reported as **(A, Q)** pairs. Empirical questions about mining and self-scaffolding harnesses are resolved against the [capability scan](../research/2026-07-30-mining-and-capability-scan.md) of 2026-07-30.
 
 The convention **L*n*-in-task / L*m*-in-lifecycle** is used where a system behaves at one level inside the phase it was handed and lower across the lifecycle. Nearly every system below has this shape, and collapsing the two numbers is how L4 claims get made.
 
@@ -537,7 +539,7 @@ Items cross-referenced to the capability scan's numbering where the scan already
 
 1. **`MEASUREMENT OWED` — the axis-B experiment of 11.1.** The central claim of this paper. Nothing else in the repository matters as much, and nobody has run it.
 2. **`MEASUREMENT OWED` — the yield of the human final check** (scan **U8**). Inject known defects of graded severity into a finished deliverable; measure human detection rate at a fixed time budget **against an adversarial agent reviewer at matched cost.** The scan's framing is exact: *if the detection rate is at or below the agent reviewer's, the final check is an accountability ritual, not a quality gate.* This repository makes the final check one of three human acts and **its yield has never been measured by anyone.** It is cheap, it is decisive for 7.1, and it should be run first among the cheap ones.
-3. **`MEASUREMENT OWED` — independent application of Section 3 to a sample of named systems.** Pass/fail on T1–T12, two independent raters, inter-rater agreement reported. Section 4 is one author's reading (R4).
+3. **`MEASUREMENT OWED` — independent application of Section 3 to a sample of named systems.** Pass/fail on T1–T12, two independent raters, inter-rater agreement reported. Section 4 is one author's reading (R5).
 4. **`MEASUREMENT OWED` — architecture and design head-to-heads** (scan **U1**, **U2**). Both are one missing arm away from existing: R2ABench supplies 68 projects, a grading rubric and a failure taxonomy but no practising architect; Design Arena supplies the protocol, the voter pool and the Elo machinery across 190+ countries but no human designer. Blind, matched-money, best-instrument-both-sides. These two dimensions carry the word *taste* in the strong claim and **have never been measured at any capability level.**
 5. **`MEASUREMENT OWED` — synthesised versus fixed harness, matched problems.** Outcome quality, defect escape rate, complexity growth and total time, with the synthesis stage's cost charged against it (3.4). AHE establishes that machine-designed harnesses beat human-designed ones; it does not establish that per-problem synthesis beats a good fixed harness on delivery outcomes.
 6. **`MEASUREMENT OWED` — option-set quality and decisions per human-minute** (scan **U6**). A/B the presented-package ritual against the specification interview, tracking whether minutes-per-decision falls as the preference model improves. No published work measures it, and without it 10.1 is unfalsifiable.
