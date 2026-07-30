@@ -1,30 +1,41 @@
 # Beyond the Specification
 
-## An Academic Critique of Specification-Driven Development for Frontier Agent Teams
+## A Boundary Critique of Prior Completeness as a Control Objective for Frontier Agent Teams
 
-**Status:** `WORKING DRAFT`  
-**Review status:** Not peer reviewed; conceptual and evidence review in progress  
+**Status:** `WORKING DRAFT — NOT PEER REVIEWED — CONCEPTUAL AND EVIDENCE REVIEW IN PROGRESS`
 **Draft date:** 2026-07-30  
 **Evidence map:** [`../research/claim-source-map-beyond-specification.md`](../research/claim-source-map-beyond-specification.md)  
 **Adversarial review:** [`../research/adversarial-review-notes.md`](../research/adversarial-review-notes.md)
 
+**Source pinpoints:** [`../research/source-pinpoint-register.md`](../research/source-pinpoint-register.md)
+
+**Doctrine corpus:** [`../research/complete-spec-doctrine-corpus.md`](../research/complete-spec-doctrine-corpus.md)
+
+**Evaluation protocol:** [`../research/preregistration-evaluation-protocol.md`](../research/preregistration-evaluation-protocol.md)
+
 ## Abstract
 
-This working paper critiques an analytic limiting case of specification-driven development: the doctrine that a sufficiently complete human-authored specification should precede and principally govern software execution. The draft has not yet established a representative school that endorses this limiting case. It does not reject requirements, contracts, invariants, tests, interface descriptions, policies, formal models, or certification evidence. It asks whether specification completeness remains a sound control objective when persistent agent teams can investigate alternatives, discover constraints, and respond to execution evidence. Requirements-engineering literature already recognizes tacit, conflicting, and evolutionary knowledge, while formal-methods cases show that precise specifications can expose errors and establish selected properties under explicit assumptions. Bounded agent studies show that execution feedback can improve action without demonstrating persistent autonomous organizations. The paper therefore treats its agent-era claims as hypotheses. It proposes layered governance through living intent, executable boundaries, a reconciled technical blueprint, constrained action, runtime evidence, and independent gates. Provisional evaluation questions identify conditions under which the critique should be narrowed or rejected; operational falsifiers remain future preregistration work.
+This working paper critiques an analytic limiting case of specification-driven development: the doctrine that a sufficiently complete human-authored specification should precede and principally govern software execution. A purposive five-source primary/first-party doctrine corpus documents narrower positions: specifications may be authoritative artifacts from which implementation is generated, approved, regenerated, or judged. Within these five artifacts, none endorses frozen whole-system completeness before all investigation, and no peer-reviewed scholarly proponent is represented; the purposive search cannot establish what the wider field does or does not endorse. The paper does not reject requirements, contracts, invariants, tests, interface descriptions, policies, formal models, or certification evidence. It asks whether specification completeness remains a sound control objective when persistent agent teams can investigate alternatives, discover constraints, and respond to execution evidence. Requirements-engineering literature recognizes tacit, conflicting, and evolutionary knowledge, while formal-methods cases show that precise specifications can expose errors and establish selected properties under explicit assumptions. Bounded agent studies show execution feedback can improve action without demonstrating persistent autonomous organizations. Agent-era claims remain hypotheses. A linked operational protocol compares complete-spec, strong iterative/spec-anchored, and layered living governance using protected outcomes and severe-tail rules; task-specific numerical margins still require a timestamped Threshold Registry before confirmatory data collection.
 
 ## 1. The target is a doctrine, not every specification
 
 A specification may be prose, a contract, an invariant, a model, a test, an interface description, a safety constraint, or an acceptance condition. Criticizing all of these together would be incoherent.
 
-The target here is narrower, but at this stage it is an **analytic limiting case**, not a doctrine this draft has shown a representative school to endorse:
+The target here is narrow. The first definition remains an **analytic limiting case**, not a doctrine the [source corpus](../research/complete-spec-doctrine-corpus.md) shows a representative modern school to endorse:
 
-> **Strong complete-spec doctrine:** humans can and should create a sufficiently complete governing representation before execution, and that representation should remain the primary controller of adaptive delivery. “Sufficiently complete” and “primary controller” still require operational definitions and a source-backed corpus before this limiting case can be attributed to actual methods.
+> **Strong complete-spec doctrine:** humans can and should create a sufficiently complete governing representation before execution, and that representation should remain the primary controller of adaptive delivery. “Sufficiently complete” and “primary controller” still require operational definitions and direct endorsement evidence before this limiting case can be attributed to actual methods.
+
+The corpus does support a related, attributable doctrine:
+
+> **Specification-as-primary-controller doctrine:** the specification should remain the authoritative artifact from which implementation is generated, regenerated, approved, or judged, even though the specification may evolve through controlled feedback.
+
+GitHub Spec Kit advocates specification-as-source while explicitly permitting exploration and feedback. Tessl supplies the strongest prior-approval example but permits updates and emergency exceptions. Allegro is a boundary source: it advocates strong living authority, rejects one-shot completeness, and reports that its practice is not yet full specification-as-source. Piskala defines and taxonomizes the radical endpoint rather than establishing practitioner endorsement. OMG MDA is a bounded historical standards precedent, not evidence of a modern whole-product school. These roles and positions are not interchangeable, and none licenses the stronger claim that all decision-relevant knowledge must be frozen before exploration.
 
 > `INFORMED HYPOTHESIS` In persistent agent-led delivery, requiring humans to encode a sufficiently complete governing specification before execution may become a bottleneck or source of false confidence when decision-relevant knowledge emerges through implementation and operation.
 
 > `FRONTIER PROPOSITION` The successor is not specification-free development but layered, traceable governance across living intent, executable constraints, technical models, constrained action, runtime evidence, and independent gates.
 
-No verified primary source directly compares these operating models in persistent, repository-scale agent teams. The paper’s central agent-era inference is not `EVIDENCE`.
+No verified primary source directly compares these operating models in persistent, repository-scale agent teams. The corpus establishes narrower doctrinal positions and boundaries, not a representative opponent, efficacy, or the paper's critique. The paper’s central agent-era inference is not `EVIDENCE`.
 
 ## 2. Research questions
 
@@ -55,9 +66,9 @@ No verified primary source directly compares these operating models in persisten
 
 **Drift.** A changed relationship among intent, blueprint, implementation, and evidence. Drift is not inherently illegitimate.
 
-## 4. The strongest case for specification
+## 4. The strongest case for explicit artifacts and evolving specification control
 
-The strongest defender does not insist on a frozen prose document. The defender argues that explicit artifacts externalize intent, constrain unreliable generation, stabilize interfaces, preserve institutional memory, enable audit and testing, make disagreement visible, and support formal reasoning.
+The strongest defender does not insist on a frozen prose document. The general case is that explicit artifacts externalize intent, constrain unreliable generation, stabilize interfaces, preserve institutional memory, enable audit and testing, make disagreement visible, and support formal reasoning. The on-target comparator is stronger: an authoritative specification can evolve through controlled feedback while remaining the principal artifact from which implementation is generated, approved, regenerated, or judged. This `IS` condition—not only the analytic `CS` limiting case—is the principal empirical opponent of layered living governance.
 
 > `EVIDENCE` Requirements engineering has long been described as interleaved, iterative, human-centered, and evolutionary rather than a one-time capture phase ([Nuseibeh and Easterbrook](https://doi.org/10.1145/336512.336523)).
 
@@ -95,7 +106,7 @@ The appropriate dependent variables are not pages or tokens. They are disagreeme
 
 ## 7. Human specification bandwidth may become a bottleneck
 
-Bounded coding agents revise actions through interface and execution feedback ([SWE-agent](https://arxiv.org/abs/2405.15793)). Reflexion stores textual reflections across attempts on bounded tasks ([Shinn et al.](https://proceedings.neurips.cc/paper_files/paper/2023/file/1b44b878bb782e6954cd888628510e90-Paper-Conference.pdf)). AgentCoder is an unreviewed preprint evaluated on HumanEval and MBPP code snippets; it separates generated programmer, test-designer, and test-executor roles, but its generated tests are not independent assurance ([Huang et al.](https://arxiv.org/abs/2312.13010)).
+Bounded coding agents revise actions through interface and execution feedback ([SWE-agent](https://arxiv.org/abs/2405.15793v3)). Reflexion stores textual reflections across attempts on bounded tasks ([Shinn et al.](https://proceedings.neurips.cc/paper_files/paper/2023/file/1b44b878bb782e6954cd888628510e90-Paper-Conference.pdf)). AgentCoder is an unreviewed preprint evaluated on HumanEval and MBPP code snippets; it separates generated programmer, test-designer, and test-executor roles, but its generated tests are not independent assurance ([Huang et al.](https://arxiv.org/abs/2312.13010v3)).
 
 > `EVIDENCE` These systems demonstrate different mechanisms of within-evaluation action revision or across-attempt textual memory on bounded tasks. They do not establish durable learning, organization-level knowledge revision, or independent assurance.
 
@@ -173,7 +184,7 @@ FAA AC 20-115D, for example, recognizes DO-178C and related supplements as accep
 
 ## 13. Counterarguments
 
-**The critique attacks a waterfall caricature.** It does if it targets requirements engineering generally. The current draft therefore treats the strong complete-spec doctrine only as an analytic limiting case and admits that iterative/spec-anchored methods may already embody much of the proposed alternative. Attribution to an actual school remains blocked until a representative source corpus is assembled.
+**The critique attacks a waterfall caricature.** It does if it targets requirements engineering generally or converts “source of truth” into “frozen before learning.” The linked corpus documents real specification-as-source, prior-approval, spec-anchored, taxonomic, and model-as-source positions, while also documenting their iteration and feedback provisions. The strong complete-spec doctrine therefore remains an analytic limiting case. The strongest real comparator is `IS`: an evolving, specification-anchored process whose principal artifact remains authoritative. Layered living governance has no novelty claim if blinded assessors cannot distinguish it from that practice.
 
 **Agents need more specification, not less.** Often true. Unreliable agents benefit from stable interfaces, tests, safety constraints, and independent oracles. The dispute concerns concentration in a comprehensive human-authored ex ante controller, not the quantity of machine-checkable boundaries.
 
@@ -183,11 +194,11 @@ FAA AC 20-115D, for example, recognizes DO-178C and related supplements as accep
 
 ## 14. Limitations
 
-This paper does not establish that specifications generally reduce quality; that SDD is uniform; that runtime evidence replaces contracts or assurance cases; that adaptive agent teams are reliable; that agents can discover contested human values; that regulated artifacts may be omitted; or that the proposed system is cheaper or safer. The literature map is purposive, not systematic. Agent evidence comes from bounded tasks and frequently depends on explicit tests or evaluators.
+This paper does not establish that specifications generally reduce quality; that SDD is uniform; that modern SDD requires frozen prior completeness; that runtime evidence replaces contracts or assurance cases; that adaptive agent teams are reliable; that agents can discover contested human values; that regulated artifacts may be omitted; or that the proposed system is cheaper or safer. The literature map and doctrine corpus are purposive, not systematic. Agent evidence comes from bounded tasks and frequently depends on explicit tests or evaluators.
 
-## 15. Evaluation and provisional rejection agenda
+## 15. Operational evaluation and rejection agenda
 
-These are evaluation questions and potential weakeners, not yet preregistered falsifiers. “Completeness,” “disproportionate delay,” “superior assurance,” task classes, minimum effect sizes, observation periods, severe-tail treatment, and decision thresholds must be operationalized before testing.
+The [operational protocol](../research/preregistration-evaluation-protocol.md) defines `CS`, `IS`, and `LG`; verified completeness dimensions; professional/system populations; T1–T4 strata; discovery adjudication; formulas; protected-outcome noninferiority gates; randomization, observation, severe-tail suspension, and BS1–BS6 decisions. Because numerical margins and samples are not frozen, this is an operational template, not a completed empirical preregistration.
 
 - **BS1 — Prior completeness:** weaken if increasing verified completeness consistently improves risk-adjusted outcomes without disproportionate delay.
 - **BS2 — Discovery:** weaken if supposed emergent discoveries are mostly foreseeable omissions that competent specification work captures.
@@ -196,8 +207,8 @@ These are evaluation questions and potential weakeners, not yet preregistered fa
 - **BS5 — Layered alternative:** reject where it increases unauthorized drift, security failure, inconsistency, cost, or recovery time.
 - **BS6 — High-assurance boundary:** retain strong specification-first methods where they yield superior assurance; weaken that boundary only if adaptive alternatives match assurance with less effort.
 
-Matched studies should measure quality, escaped defects, ambiguity resolution, rework, decision latency, human effort, security events, traceability, unauthorized drift, total cost, and recovery. They should compare complete-spec, strong iterative/spec-anchored, and layered living-governance conditions.
+BS5 retains `LG` for a registered stratum only if it is noninferior on every protected outcome and improves a designated adaptation, traceability, recovery, or cost measure by the frozen minimum effect against both controls. It is rejected on drift, security, inconsistency, severe-tail, cost, or recovery margin breach; distinctiveness is rejected if blinded assessors cannot distinguish it from strong evolving-spec practice. High-assurance conclusions remain domain- and obligation-specific.
 
 ## 16. Conclusion
 
-The intellectually defensible claim is not that specifications are obsolete. It is that prior completeness may be the wrong control objective for uncertain adaptive work. Specifications survive as contracts, invariants, interfaces, tests, hazards, formal models, and authoritative commitments. What should be contested is the concentration of governance in a comprehensive human-authored document whose apparent completeness can exceed the knowledge available when it is written. Whether layered living governance is better remains an empirical question—and one the proposed architecture must be allowed to lose.
+The intellectually defensible claim is not that specifications are obsolete. It is that prior completeness may be the wrong control objective for uncertain adaptive work, while strong evolving/spec-anchored practice remains the comparator to beat. Specifications survive as contracts, invariants, interfaces, tests, hazards, formal models, and authoritative commitments. What should be contested is the concentration of governance in a comprehensive human-authored document whose apparent completeness can exceed the knowledge available when it is written. Whether layered living governance is better remains an empirical question—and one the proposed architecture must be allowed to lose.

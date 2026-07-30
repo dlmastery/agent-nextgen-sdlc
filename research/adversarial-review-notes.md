@@ -28,7 +28,7 @@
 
 The review recommends direct engagement, after source-level verification, with:
 
-- Bainbridge, “Ironies of Automation,” DOI [10.1016/0005-1098(83)90046-8](https://doi.org/10.1016/0005-1098(83)90046-8).
+- Bainbridge, “Ironies of Automation,” DOI [10.1016/0005-1098(83)90046-8](https://doi.org/10.1016/0005-1098%2883%2990046-8).
 - Woods and Hollnagel, *Joint Cognitive Systems*, DOI [10.1201/9781420005684](https://doi.org/10.1201/9781420005684).
 - Elish, “Moral Crumple Zones,” DOI [10.17351/ests2019.260](https://doi.org/10.17351/ests2019.260).
 - Amershi et al., “Guidelines for Human-AI Interaction,” DOI [10.1145/3290605.3300233](https://doi.org/10.1145/3290605.3300233).
@@ -42,7 +42,7 @@ These entries are research candidates, not claim support until their original te
 
 ### Paper I
 
-> `FRONTIER PROPOSITION` In delivery settings where agent systems meet explicit capability, security, and assurance thresholds, agents may perform most bounded technical execution. Designated human institutions would retain authority over goals, constraints, deployment boundaries, exceptions, and acceptance of residual risk. The relevant question is when this arrangement outperforms human-led and other hybrid alternatives.
+> `FRONTIER PROPOSITION` In delivery settings where agent systems meet preregistered, stratum-specific capability, security, and assurance thresholds, agents may perform most bounded technical execution. Designated human institutions would retain authority over goals, constraints, deployment boundaries, exceptions, and acceptance of residual risk. The relevant question is when this arrangement outperforms human-led and other hybrid alternatives.
 
 ### Paper II
 
@@ -74,7 +74,7 @@ These entries are research candidates, not claim support until their original te
 
 Keep all artifacts marked:
 
-**WORKING DRAFT — NOT PEER REVIEWED — CONCEPTUAL AND EVIDENCE REVIEW IN PROGRESS**
+> **WORKING DRAFT — NOT PEER REVIEWED — CONCEPTUAL AND EVIDENCE REVIEW IN PROGRESS**
 
 Do not claim preprint status, systematic review, demonstrated superiority, legal compliance, or peer review.
 
@@ -93,4 +93,10 @@ A fresh reviewer returned `STOP / MAJOR REVISION` for scholarly or preprint rele
 9. AgentCoder must be identified as an unreviewed code-snippet-benchmark preprint with generated-test limitations;
 10. omnibus source ranges in hypotheses must be decomposed into discrete motivating premises.
 
-The working drafts and maps were repaired for findings 1, 2, and 5–10. Findings 3 and 4 remain explicit release blockers: source-level pinpoints and preregistered operational thresholds are future research work, not details to invent in this draft.
+The working drafts and maps were repaired for findings 1, 2, and 5–10. Findings 3 and 4 were advanced on 2026-07-30 through source and evaluation controls:
+
+- [`source-pinpoint-register.md`](./source-pinpoint-register.md) records exact quotation and page/table/clause support for 29 of 30 mapped paper entries, including the bounded contrary Becker et al. RCT. A public university-hosted IEEE scan cleared BS-S12 (Lehman). AF-S11 (Seto/Simplex) remains blocked because the publisher body is inaccessible and the discovered author-hosted copy is dead. METR claims used for release-stable evidence now rely on arXiv v4 and an official repository release commit; the exact live-page 16-hour threshold is excluded rather than laundered into an immutable claim.
+- [`complete-spec-doctrine-corpus.md`](./complete-spec-doctrine-corpus.md) records five directly inspected, source-pinned doctrinal artifacts: GitHub Spec Kit, Tessl, Allegro, Piskala, and OMG MDA. Piskala is counted as taxonomy, not endorsement. The corpus supports narrower specification-as-primary-controller positions while showing that the strongest modern advocacy/practice sources retain iteration and feedback; frozen prior completeness remains an analytic limiting case.
+- [`preregistration-evaluation-protocol.md`](./preregistration-evaluation-protocol.md) operationalizes AF1–AF6 and BS1–BS6 with comparators, populations, task strata, formulas, protected-outcome noninferiority gates, observation periods, severe-tail suspension, multiplicity, missingness, and retain/narrow/reject decisions. It deliberately leaves task-specific numerical margins blank until investigators freeze a timestamped Threshold Registry before data collection.
+
+These controls remove the absence-of-any-corpus, BS-S12, and material dynamic-METR blockers for internal drafting. They do not resolve representative-opponent, peer-reviewed-school, treatment-distinctiveness, or comparative-efficacy concerns. AF-S11 remains an inaccessible-source record but has been removed from both papers' evidence bridges, so no release claim depends on it. Scholarly/preprint release is still not cleared: remaining gates include independent scholarly/method review and, for confirmatory empirical claims, a selected design with a frozen task-specific Threshold Registry, exposure, instruments, systems, power analysis, and analysis code. The current protocol remains an operational template, not a completed preregistration.
