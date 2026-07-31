@@ -1,7 +1,7 @@
 # Evidence Admissibility Ledger
 
 **Repository:** Agent-NextGen SDLC  
-**Ledger date:** 2026-07-29  
+**Ledger date:** 2026-07-31
 **Status:** Working research control; not peer reviewed  
 **Purpose:** Prevent raw agent research, vendor claims, stale benchmark figures, and claim-adjacent citations from entering publication drafts without explicit qualification.
 
@@ -147,6 +147,27 @@ The current evidence does **not** establish that Agent-First SDLC necessarily:
 - causes catastrophic supervisory failure;
 - or already supports reliable L5/L6 autonomous enterprise software delivery.
 
+## E. Autonomous-mining evidence boundary
+
+| Topic | Status | Admissible wording | Transfer limit |
+|---|---|---|---|
+| Sparse preference learning | `ADMIT_WITH_LIMITS` | Christiano et al. trained reward models from pairwise human trajectory comparisons in bounded Atari and simulated-robotics experiments with feedback on less than 1% of interactions. | No product-taste, contested-value, organizational-authority, privacy, or software-delivery conclusion. |
+| Selective prediction | `ADMIT_WITH_LIMITS` | SelectiveNet integrates a reject option and reports risk–coverage trade-offs on bounded supervised datasets. | Does not supply governance thresholds or guarantee calibration under distribution shift or adversarial input. |
+| Lifecycle feedback and override | `ADMIT_WITH_LIMITS` | NIST AI RMF 1.0 recommends documented human–AI roles, external feedback, regular assessment, monitoring, appeal, override, recovery, and change management. | Voluntary guidance, not proof that sparse human involvement is safe or efficient. |
+| Interoperable provenance | `ADMIT_WITH_LIMITS` | W3C PROV-O provides classes and properties for representing and exchanging provenance across systems and contexts. | Provenance representation is not truth, completeness, integrity, consent, privacy, or correctness. |
+| Behavioral preference identifiability | `ADMIT_WITH_LIMITS` | Armstrong and Mindermann show that observed policy does not generally identify a unique reward function separately from planning assumptions, and that simplicity alone can select degenerate explanations. | Formal model boundary; does not imply every explicit-feedback or narrow predictive system is useless. |
+| Twelve-miner taxonomy | `INFERENCE` | The control plane proposes research, taste, context, opportunity, requirement, codebase, risk, evaluation, telemetry, incident, contradiction, and process miners. | Design synthesis; do not describe it as consensus, standard, or validated operating model. |
+| Reduced human dependence | `INFERENCE` | Mining may reduce routine research/specification/review burden if full costs and protected outcomes pass AF7/BS7. | No mapped persistent-organization comparative evidence; must remain hypothesis/frontier proposition. |
+
+Blocked formulations:
+
+- agents can infer a person's or organization's true taste from behavior;
+- telemetry or majority preference authorizes a goal, prohibition, or risk-tolerance change;
+- confidence alone defines when human involvement is unnecessary;
+- public availability creates permission to collect, retain, infer from, or repurpose data;
+- provenance or multiple agreeing agents establish independent truth;
+- mining reduces human labor unless source acquisition, curation, adjudication, assurance, privacy, correction, and recovery are included.
+
 # III. Drafting gate
 
 Before a claim enters either paper:
@@ -161,6 +182,8 @@ Before a claim enters either paper:
 8. Do not generalize standards or law without jurisdiction and applicability analysis.
 9. Preserve contradictory evidence and null findings.
 10. Record what evidence could falsify the paper’s inference.
+11. For mined personal, behavioral, or operational evidence, record authority/consent, purpose, sensitivity, retention, deletion/correction, and prohibited uses.
+12. Distinguish a calibrated abstention policy from unvalidated model confidence.
 
 ## Current gate verdict
 
