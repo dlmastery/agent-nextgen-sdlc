@@ -3,7 +3,7 @@
 ## A Boundary Critique of Prior Completeness as a Control Objective for Frontier Agent Teams
 
 **Status:** `WORKING DRAFT — NOT PEER REVIEWED — CONCEPTUAL AND EVIDENCE REVIEW IN PROGRESS`
-**Draft date:** 2026-07-30  
+**Draft date:** 2026-07-31
 **Evidence map:** [`../research/claim-source-map-beyond-specification.md`](../research/claim-source-map-beyond-specification.md)  
 **Adversarial review:** [`../research/adversarial-review-notes.md`](../research/adversarial-review-notes.md)
 
@@ -15,7 +15,7 @@
 
 ## Abstract
 
-This working paper critiques an analytic limiting case of specification-driven development: the doctrine that a sufficiently complete human-authored specification should precede and principally govern software execution. A purposive five-source primary/first-party doctrine corpus documents narrower positions: specifications may be authoritative artifacts from which implementation is generated, approved, regenerated, or judged. Within these five artifacts, none endorses frozen whole-system completeness before all investigation, and no peer-reviewed scholarly proponent is represented; the purposive search cannot establish what the wider field does or does not endorse. The paper does not reject requirements, contracts, invariants, tests, interface descriptions, policies, formal models, or certification evidence. It asks whether specification completeness remains a sound control objective when persistent agent teams can investigate alternatives, discover constraints, and respond to execution evidence. Requirements-engineering literature recognizes tacit, conflicting, and evolutionary knowledge, while formal-methods cases show that precise specifications can expose errors and establish selected properties under explicit assumptions. Bounded agent studies show execution feedback can improve action without demonstrating persistent autonomous organizations. Agent-era claims remain hypotheses. A linked operational protocol compares complete-spec, strong iterative/spec-anchored, and layered living governance using protected outcomes and severe-tail rules; task-specific numerical margins still require a timestamped Threshold Registry before confirmatory data collection.
+This working paper critiques an analytic limiting case of specification-driven development: the doctrine that a sufficiently complete human-authored specification should precede and principally govern software execution. It adds a bounded alternative to repeated human elicitation: an autonomous mining fabric that collects authorized research, preference, context, constraint, code, risk, evaluation, telemetry, failure, and feedback evidence with provenance, uncertainty, privacy, and abstention controls. A purposive five-source primary/first-party doctrine corpus documents narrower positions: specifications may be authoritative artifacts from which implementation is generated, approved, regenerated, or judged. Within these five artifacts, none endorses frozen whole-system completeness before all investigation, and no peer-reviewed scholarly proponent is represented; the purposive search cannot establish what the wider field does or does not endorse. The paper does not reject requirements, contracts, invariants, tests, interface descriptions, policies, formal models, or certification evidence. It asks whether specification completeness remains a sound control objective when persistent agent teams can investigate alternatives, discover constraints, and respond to execution evidence. Requirements-engineering literature recognizes tacit, conflicting, and evolutionary knowledge, while formal-methods cases show that precise specifications can expose errors and establish selected properties under explicit assumptions. Bounded agent studies show execution feedback can improve action without demonstrating persistent autonomous organizations. Agent-era claims remain hypotheses. A linked operational protocol compares complete-spec, strong iterative/spec-anchored, and layered living governance using protected outcomes and severe-tail rules; task-specific numerical margins still require a timestamped Threshold Registry before confirmatory data collection.
 
 ## 1. The target is a doctrine, not every specification
 
@@ -47,6 +47,7 @@ No verified primary source directly compares these operating models in persisten
 6. Which forms—contracts, invariants, policies, interfaces, tests, safety constraints, or regulated artifacts—remain indispensable?
 7. Does layered living governance produce better risk-adjusted outcomes than strong specification-first practice?
 8. Where does specification-first remain superior?
+9. Can autonomous mining reduce human specification bandwidth while preserving privacy, legitimate authority, semantic adequacy, and effective veto/recovery?
 
 ## 3. Taxonomy
 
@@ -63,6 +64,8 @@ No verified primary source directly compares these operating models in persisten
 **Completeness.** Not document length. Candidate dimensions include behavioral, interface, exception, decision, and traceability coverage. The paper cannot test its thesis until completeness has an operational measure.
 
 **Discovery.** Decision-relevant information generated through prototyping, execution, testing, environmental inspection, or operation.
+
+**Autonomous mining.** Authorized, provenance-preserving collection and analysis of decision-relevant evidence. It produces provisional hypotheses and decision packets; it does not itself authorize normative change.
 
 **Drift.** A changed relationship among intent, blueprint, implementation, and evidence. Drift is not inherently illegitimate.
 
@@ -114,6 +117,22 @@ Bounded coding agents revise actions through interface and execution feedback ([
 
 This claim must include specification, review, correction, and incident costs. It fails if spec-centric teams scale with stable human effort and superior risk-adjusted outcomes.
 
+### 7.1 Autonomous mining as a bounded discovery mechanism
+
+The proposed alternative does not wait for humans to restate every discoverable fact. The [Autonomous Mining Control Plane](../research/autonomous-mining-control-plane.md) defines first-class research, taste/preference, user/context, problem/opportunity, requirement/constraint, codebase/architecture, risk, evaluation/oracle, telemetry/outcome, failure/incident, feedback/contradiction, and process miners. Each output carries provenance, authority or consent basis, freshness, confidence method, contradictions, sensitivity, allowed uses, and expiry.
+
+> `EVIDENCE` Christiano et al. learned reward models from sparse pairwise human comparisons in bounded simulated tasks; this demonstrates one preference-learning mechanism, not reliable product taste or legitimate authority ([Christiano et al.](https://proceedings.neurips.cc/paper/2017/hash/d5e2c0adad503c91f91df240d0cd4e49-Abstract.html)).
+
+> `EVIDENCE` SelectiveNet models a risk–coverage trade-off with an explicit reject option in bounded supervised tasks; it does not establish software-governance thresholds ([Geifman and El-Yaniv](https://proceedings.mlr.press/v97/geifman19a.html)).
+
+> `EVIDENCE` Armstrong and Mindermann show that behavior does not generally identify a unique reward function separately from a planning algorithm; simplicity assumptions can prefer degenerate explanations. Behavioral evidence therefore cannot be treated as unambiguous intent ([Armstrong and Mindermann](https://proceedings.neurips.cc/paper_files/paper/2018/hash/d89a66c7c80a29b1bdbab0f2a1a94af8-Abstract.html)).
+
+> `EVIDENCE` NIST AI RMF 1.0 recommends documented human–AI roles, external feedback, ongoing assessment, post-deployment monitoring, appeal, override, recovery, and change management. It is voluntary guidance and does not prescribe sparse-human mining ([NIST](https://doi.org/10.6028/NIST.AI.100-1)).
+
+> `INFORMED HYPOTHESIS` A provenance-bearing mining fabric can reduce human specification and research effort when authorized evidence exists, calibrated abstention catches unresolved cases, and protected quality, privacy, security, authority, and recovery outcomes remain noninferior.
+
+The hypothesis fails if mined preferences become covert profiling; if source manipulation or prompt injection controls action; if apparent confidence hides disagreement; if collection and curation exceed saved human effort; or if affected people cannot inspect, correct, appeal, or delete consequential inferences.
+
 ## 8. Conformance is not adequacy
 
 Formal verification establishes correspondence to a model and selected properties under assumptions. It does not by itself establish that the model expresses every legitimate stakeholder goal or environmental fact. Conversely, observed runtime success samples visited conditions and cannot prove every universal or rare-event property.
@@ -147,13 +166,14 @@ The hypothesis fails if the layered system becomes equally expensive, easier to 
 ## 11. Proposed layered alternative
 
 1. **Living intent** controlled by legitimate authorities.
-2. **Executable boundaries** where precision is possible: contracts, invariants, tests, policies, interfaces, and hazards.
-3. **Living technical blueprint** recording architecture, assumptions, decisions, and uncertainty.
-4. **Constrained action** through least privilege, sandboxes, staged change, and explicit escalation.
-5. **Runtime assurance** from independent evaluation and operation.
-6. **Traceable reconciliation** among intent, blueprint, implementation, and evidence.
-7. **Uncertainty registers** that preserve unresolved questions instead of laundering them into confident prose.
-8. **Versioned authority and evidence histories** for accountability and recovery.
+2. **Autonomous mining fabric** that gathers authorized research, preference, context, constraint, code, risk, evaluation, telemetry, failure, and feedback evidence before requesting human labor.
+3. **Executable boundaries** where precision is possible: contracts, invariants, tests, policies, interfaces, and hazards.
+4. **Living technical blueprint** recording architecture, assumptions, decisions, and uncertainty.
+5. **Constrained action** through least privilege, sandboxes, staged change, selective abstention, and explicit escalation.
+6. **Runtime assurance** from independent evaluation and operation.
+7. **Traceable reconciliation** among sources, intent, blueprint, implementation, and evidence.
+8. **Uncertainty and contradiction registers** that preserve unresolved questions instead of laundering them into confident prose.
+9. **Versioned authority, consent, retention, and evidence histories** for accountability, correction, deletion, and recovery.
 
 > `FRONTIER PROPOSITION` This layered model should replace comprehensive frozen prose as the default primary controller for uncertain, reversible, and observable agent work.
 
@@ -194,11 +214,11 @@ FAA AC 20-115D, for example, recognizes DO-178C and related supplements as accep
 
 ## 14. Limitations
 
-This paper does not establish that specifications generally reduce quality; that SDD is uniform; that modern SDD requires frozen prior completeness; that runtime evidence replaces contracts or assurance cases; that adaptive agent teams are reliable; that agents can discover contested human values; that regulated artifacts may be omitted; or that the proposed system is cheaper or safer. The literature map and doctrine corpus are purposive, not systematic. Agent evidence comes from bounded tasks and frequently depends on explicit tests or evaluators.
+This paper does not establish that specifications generally reduce quality; that SDD is uniform; that modern SDD requires frozen prior completeness; that runtime evidence replaces contracts or assurance cases; that adaptive agent teams are reliable; that agents can discover contested human values or infer product taste reliably; that mining private or behavioral data is generally legitimate; that regulated artifacts may be omitted; or that the proposed system is cheaper or safer. The literature map and doctrine corpus are purposive, not systematic. Agent evidence comes from bounded tasks and frequently depends on explicit tests or evaluators.
 
 ## 15. Operational evaluation and rejection agenda
 
-The [operational protocol](../research/preregistration-evaluation-protocol.md) defines `CS`, `IS`, and `LG`; verified completeness dimensions; professional/system populations; T1–T4 strata; discovery adjudication; formulas; protected-outcome noninferiority gates; randomization, observation, severe-tail suspension, and BS1–BS6 decisions. Because numerical margins and samples are not frozen, this is an operational template, not a completed empirical preregistration.
+The [operational protocol](../research/preregistration-evaluation-protocol.md) defines `CS`, `IS`, and `LG`; mining-enabled and mining-disabled treatments; verified completeness dimensions; professional/system populations; T1–T4 strata; discovery adjudication; formulas; protected-outcome noninferiority gates; randomization, observation, severe-tail suspension, and BS1–BS7 decisions. Because numerical margins and samples are not frozen, this is an operational template, not a completed empirical preregistration.
 
 - **BS1 — Prior completeness:** weaken if increasing verified completeness consistently improves risk-adjusted outcomes without disproportionate delay.
 - **BS2 — Discovery:** weaken if supposed emergent discoveries are mostly foreseeable omissions that competent specification work captures.
@@ -206,9 +226,10 @@ The [operational protocol](../research/preregistration-evaluation-protocol.md) d
 - **BS4 — Control illusion:** weaken if runtime evidence adds little predictive or preventive value after controlling for specification quality.
 - **BS5 — Layered alternative:** reject where it increases unauthorized drift, security failure, inconsistency, cost, or recovery time.
 - **BS6 — High-assurance boundary:** retain strong specification-first methods where they yield superior assurance; weaken that boundary only if adaptive alternatives match assurance with less effort.
+- **BS7 — Mining substitution:** reject or narrow where mining does not reduce human specification/research burden or improve discovery after full costs, or where it worsens privacy, security, authority, requirement omission, preference correction, or severe-tail outcomes.
 
 BS5 retains `LG` for a registered stratum only if it is noninferior on every protected outcome and improves a designated adaptation, traceability, recovery, or cost measure by the frozen minimum effect against both controls. It is rejected on drift, security, inconsistency, severe-tail, cost, or recovery margin breach; distinctiveness is rejected if blinded assessors cannot distinguish it from strong evolving-spec practice. High-assurance conclusions remain domain- and obligation-specific.
 
 ## 16. Conclusion
 
-The intellectually defensible claim is not that specifications are obsolete. It is that prior completeness may be the wrong control objective for uncertain adaptive work, while strong evolving/spec-anchored practice remains the comparator to beat. Specifications survive as contracts, invariants, interfaces, tests, hazards, formal models, and authoritative commitments. What should be contested is the concentration of governance in a comprehensive human-authored document whose apparent completeness can exceed the knowledge available when it is written. Whether layered living governance is better remains an empirical question—and one the proposed architecture must be allowed to lose.
+The intellectually defensible claim is not that specifications are obsolete or that agents can infer everything humans value. It is that prior completeness may be the wrong control objective for uncertain adaptive work, while strong evolving/spec-anchored practice remains the comparator to beat. Specifications survive as contracts, invariants, interfaces, tests, hazards, formal models, and authoritative commitments. What should be contested is the concentration of governance in a comprehensive human-authored document whose apparent completeness can exceed the knowledge available when it is written, and the assumption that humans must manually restate evidence that authorized systems could mine, challenge, and package for sparse decisions. Whether layered living governance is better remains an empirical question—and one the proposed architecture must be allowed to lose.

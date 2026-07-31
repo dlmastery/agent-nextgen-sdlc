@@ -1,9 +1,9 @@
 # Claim-to-Source Map: Beyond the Specification
 
-**Version and access date:** 2026-07-30  
-**Status:** `WORKING DRAFT — NOT PEER REVIEWED`. This is a purposive evidence map, not a systematic review. Exact quotation/page/table/clause records are in the [pinpoint register](./source-pinpoint-register.md). All fifteen entries have verified pinpoints. The separate [doctrine corpus](./complete-spec-doctrine-corpus.md) maps five directly inspected doctrinal artifacts and their source-specific roles and anti-strawman boundaries. This is not release clearance.
+**Version and access date:** 2026-07-31
+**Status:** `WORKING DRAFT — NOT PEER REVIEWED`. This is a purposive evidence map, not a systematic review. Exact quotation/page/table/clause records are in the [pinpoint register](./source-pinpoint-register.md). All twenty entries have verified pinpoints. The separate [doctrine corpus](./complete-spec-doctrine-corpus.md) maps five directly inspected doctrinal artifacts and their source-specific roles and anti-strawman boundaries. This is not release clearance.
 
-**Evaluation control:** The [operational protocol](./preregistration-evaluation-protocol.md) defines BS1–BS6 populations, comparators, metrics, threshold fields, observation periods, severe-tail rules, and decisions. Numerical fields must be frozen per task stratum before data collection.
+**Evaluation control:** The [operational protocol](./preregistration-evaluation-protocol.md) defines BS1–BS7 populations, comparators, metrics, threshold fields, observation periods, severe-tail rules, and decisions. Numerical fields must be frozen per task stratum before data collection.
 
 ## Target definition
 
@@ -38,15 +38,27 @@ GitHub Spec Kit advocates specification-as-source; Tessl supplies a strong prior
 | BS-S14 | `QUALIFY` | `EVIDENCE` Reflexion used feedback and stored reflection to improve later attempts on bounded tasks. | Shinn et al., [NeurIPS paper](https://proceedings.neurips.cc/paper_files/paper/2023/file/1b44b878bb782e6954cd888628510e90-Paper-Conference.pdf) | Bounded benchmarks, feedback-dependent, no formal guarantee or persistent organization. |
 | BS-S15 | `QUALIFY` | `EVIDENCE` AgentCoder separated programmer, test-designer, and test-executor roles and iterated with generated tests on code-snippet benchmarks. | Huang et al., [arXiv v3](https://arxiv.org/abs/2312.13010v3) | Unreviewed preprint; HumanEval/MBPP; generated tests are not independent assurance; no long-running repository, deployment, or changing stakeholders. |
 
+## Evidence adjacent to autonomous mining
+
+| ID | Status | Epistemic label and bounded claim | Primary source | Scope / limit |
+|---|---|---|---|---|
+| BS-S16 | `QUALIFY` | `EVIDENCE` Pairwise human trajectory comparisons trained reward models in bounded Atari and simulated-robotics experiments with feedback on less than 1% of interactions. | Christiano et al., NeurIPS 2017, [paper](https://proceedings.neurips.cc/paper/2017/hash/d5e2c0adad503c91f91df240d0cd4e49-Abstract.html) | Preference-learning mechanism, not evidence that agents infer product taste, contested values, or complete requirements. |
+| BS-S17 | `QUALIFY` | `EVIDENCE` SelectiveNet integrates a reject option and evaluates a risk–coverage trade-off on bounded supervised tasks. | Geifman and El-Yaniv, ICML 2019, [PMLR](https://proceedings.mlr.press/v97/geifman19a.html) | No direct transfer to specification completeness, agent governance, or sparse-human escalation. |
+| BS-S18 | `QUALIFY` | `EVIDENCE` NIST AI RMF 1.0 calls for documented human–AI roles, external feedback, ongoing assessment, monitoring, appeal, override, recovery, and change management. | NIST AI 100-1, [DOI](https://doi.org/10.6028/NIST.AI.100-1) | Voluntary guidance; not comparative evidence for mining-enabled layered governance. |
+| BS-S19 | `PASS` | `EVIDENCE` W3C PROV-O provides a vocabulary for representing and interchanging provenance information generated in different systems and contexts. | W3C Recommendation, [PROV-O](https://www.w3.org/TR/prov-o/) | Provenance representation does not establish semantic adequacy, consent, privacy, integrity, or correctness. |
+| BS-S20 | `PASS` | `EVIDENCE` Behavior alone does not generally identify a unique reward function separately from a planning algorithm; simplicity assumptions can prefer degenerate explanations. | Armstrong and Mindermann, NeurIPS 2018, [paper](https://proceedings.neurips.cc/paper_files/paper/2018/hash/d89a66c7c80a29b1bdbab0f2a1a94af8-Abstract.html) | Formal model boundary, not a proof that every bounded preference predictor fails; it rules out treating observed behavior as unambiguous intent. |
+
 ## Argument bridge
 
 1. `EVIDENCE`: Requirements knowledge can be incomplete, tacit, conflicting, and evolutionary (BS-S8–S12). Lehman's laws are bounded to established evolving-program environments and are not immutable universals.
 2. `EVIDENCE`: Explicit contracts and formal models can expose errors and establish selected properties under assumptions (BS-S1–S7).
 3. `EVIDENCE`: Bounded systems show distinct mechanisms: SWE-agent revises actions within an environment; Reflexion stores textual reflections across attempts; AgentCoder, an unreviewed preprint, iterates against generated tests on code snippets. None establishes durable organizational learning or independent assurance (BS-S13–S15).
-4. `INFORMED HYPOTHESIS`: When agent investigation and execution outrun human maintenance of a comprehensive document, a frozen human-authored specification may become stale or costly as the primary controller.
-5. `FRONTIER PROPOSITION`: A better default may be minimally sufficient living intent, executable boundaries, a reconciled technical blueprint, constrained execution, runtime evidence, and independent gates.
+4. `EVIDENCE`: Adjacent work demonstrates bounded sparse preference elicitation, reject-option risk–coverage trade-offs, lifecycle feedback/override guidance, and interoperable provenance representation; a separate formal result shows behavior-to-preference inference is not uniquely identified without assumptions. None demonstrates the combined mining fabric or software-organization transfer (BS-S16–S20).
+5. `INFORMED HYPOTHESIS`: When agent investigation and execution outrun human maintenance of a comprehensive document, a frozen human-authored specification may become stale or costly as the primary controller.
+6. `INFORMED HYPOTHESIS`: Authorized, provenance-bearing mining may reduce the human effort needed to discover and restate available evidence if calibrated abstention and protected-outcome gates hold.
+7. `FRONTIER PROPOSITION`: A better default may be a mining fabric, minimally sufficient living intent, executable boundaries, a reconciled technical blueprint, constrained execution, runtime evidence, and independent gates.
 
-Steps 4 and 5 are not directly demonstrated by steps 1–3.
+Steps 5–7 are not directly demonstrated by steps 1–4.
 
 ## Retention rule
 
@@ -61,6 +73,8 @@ Increase up-front rigor with consequence, irreversibility, stable formalizable h
 | Formal conformance proves that a system solves the right real-world problem. | `FAIL` | Verification is conditional on the validity and scope of the specification and assumptions. |
 | More prose necessarily produces shared understanding or control. | `FAIL` | Document volume and semantic agreement are different variables; no direct monotonic evidence. |
 | The living-intent architecture is established consensus. | `FAIL` | It is an evidence-informed synthesis and `FRONTIER PROPOSITION`. |
+| Sparse preference learning proves that product taste or complete requirements can be inferred. | `FAIL` | The mapped study is bounded to simulated reinforcement-learning tasks and does not establish authority or software transfer. |
+| Mining reduces human specification effort without new privacy, security, or assurance costs. | `FAIL` | No mapped comparative study of persistent software organizations exists. |
 
 ## Paper-level falsifiers
 

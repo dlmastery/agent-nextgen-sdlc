@@ -1,7 +1,7 @@
 # Primary-Source Pinpoint Register
 
 **Status:** `WORKING DRAFT — NOT PEER REVIEWED — SOURCE AUDIT IN PROGRESS`
-**Audit date:** 2026-07-30
+**Audit date:** 2026-07-31
 
 A record is admissible only for wording no broader than its quoted passage and boundary. Page numbers are printed/source pages unless identified as PDF pages. Primary PDFs were downloaded and text-checked on the audit date. Inaccessible and dynamic artifacts remain blocked or qualified.
 
@@ -117,6 +117,26 @@ Specification commit [`a1392c50…`](https://github.com/Arize-ai/openinference/t
 
 [Provenance v1.2](https://slsa.dev/spec/v1.2/provenance); [versioned source](https://github.com/slsa-framework/slsa/blob/19e4e2f005f871270c4f555fc47afecfb37f3efe/docs/spec/v1.2/provenance.md). Opening paragraph: provenance describes “where, when, and how something was produced.” Pass for production provenance; fail as semantic-correctness or safety proof.
 
+### AF-S16 / BS-S16 — Christiano et al. (2017) — `QUALIFY`
+
+*Deep Reinforcement Learning from Human Preferences*, NeurIPS 2017, [proceedings page](https://proceedings.neurips.cc/paper/2017/hash/d5e2c0adad503c91f91df240d0cd4e49-Abstract.html). PDF p. 1, Abstract: goals are defined from non-expert human preferences between pairs of trajectory segments; the reported Atari and simulated-robotics experiments provided feedback on less than 1% of agent interactions. PDF p. 2, Introduction: humans compare possible trajectories, the comparisons train a reward function, and reinforcement learning optimizes that learned function. Boundary: simulated bounded tasks; no product-taste, stakeholder-authority, privacy, software-delivery, or contested-value result.
+
+### AF-S17 / BS-S17 — Geifman and El-Yaniv (2019) — `QUALIFY`
+
+*SelectiveNet: A Deep Neural Network with an Integrated Reject Option*, ICML 2019, [PMLR page](https://proceedings.mlr.press/v97/geifman19a.html). PDF p. 1, Abstract and Introduction: the architecture integrates a reject option and reports improved risk–coverage trade-offs on selected classification/regression datasets. PDF p. 2, §2: a selective model returns a prediction when the selection function accepts and “don't know” when it rejects; risk can be traded against coverage. Boundary: supervised i.i.d. formulation and evaluated datasets; no governance threshold, distribution-shift guarantee, or software-agent transfer.
+
+### AF-S18 / BS-S18 — NIST AI RMF 1.0 (2023) — `QUALIFY`
+
+NIST AI 100-1, [official DOI](https://doi.org/10.6028/NIST.AI.100-1). Table 1, printed p. 23: GOVERN 3.2 differentiates roles and responsibilities for human–AI configurations and oversight; GOVERN 5.1–5.2 collects external feedback and incorporates adjudicated feedback into design and implementation. Printed pp. 28–29: MEASURE calls for regular operational testing, uncertainty measures, independent review, and consultation according to risk tolerance. Table 4, printed p. 32: MANAGE 4.1 includes user input, appeal, override, decommissioning, incident response, recovery, and change management. Appendix C, printed p. 41: research is still needed on whether humans are empowered and incentivized to challenge AI outputs. Boundary: voluntary, non-sector-specific risk-management guidance; no autonomous-mining prescription or comparative sparse-human evidence.
+
+### AF-S19 / BS-S19 — W3C PROV-O (2013) — `PASS/FAIL`
+
+W3C Recommendation, [PROV-O](https://www.w3.org/TR/prov-o/). Abstract: PROV-O expresses the PROV Data Model in OWL2 and provides classes, properties, and restrictions to represent and interchange provenance information generated in different systems and contexts. §2.1 relates entities, activities, and agents and properties for derivation, generation, use, attribution, association, and delegation. Pass for interoperable provenance representation; fail as evidence that records are complete, truthful, private, integrity-protected, or sufficient for a decision.
+
+### AF-S20 / BS-S20 — Armstrong and Mindermann (2018) — `PASS/FAIL`
+
+*Occam's Razor Is Insufficient to Infer the Preferences of Irrational Agents*, NeurIPS 2018, [official proceedings](https://proceedings.neurips.cc/paper_files/paper/2018/hash/d89a66c7c80a29b1bdbab0f2a1a94af8-Abstract.html). Abstract: a policy is compatible with many reward-function and planning-algorithm pairs, including degenerate pairs; simplicity alone is insufficient because the simplicity of a planning algorithm depends on the reward function and vice versa. Paper §§1–3 formalize the decomposition and no-free-lunch-style result. Pass as a formal identifiability boundary; fail as evidence that all explicit-feedback or bounded preference-learning systems are useless.
+
 ## Complete-specification doctrine corpus
 
 The separate [doctrine corpus](./complete-spec-doctrine-corpus.md) contains five directly inspected, source-pinned records:
@@ -129,4 +149,4 @@ The separate [doctrine corpus](./complete-spec-doctrine-corpus.md) contains five
 
 ## Gate result
 
-Pinpoints are recorded for **29 of 30** mapped paper entries, plus all **5** doctrine-corpus records. **Blocked and excluded from both papers' evidence bridges:** AF-S11 only. BS-S7 and AF-S4 now use immutable arXiv/repository support; the exact live-page threshold is excluded from release-stable evidence. This advances internal drafting but does not by itself clear scholarly/preprint release.
+Pinpoints are recorded for **39 of 40** mapped paper entries, plus all **5** doctrine-corpus records. **Blocked and excluded from both papers' evidence bridges:** AF-S11 only. BS-S7 and AF-S4 now use immutable arXiv/repository support; the exact live-page threshold is excluded from release-stable evidence. This advances internal drafting but does not by itself clear scholarly/preprint release.

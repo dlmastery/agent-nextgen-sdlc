@@ -1,7 +1,7 @@
 # Agent-First, Human-Second
 
 **Status:** `WORKING DRAFT — NOT PEER REVIEWED — CONCEPTUAL AND EVIDENCE REVIEW IN PROGRESS`
-**Draft date:** 2026-07-30  
+**Draft date:** 2026-07-31
 **Evidence map:** [`../research/claim-source-map-agent-first.md`](../research/claim-source-map-agent-first.md)  
 **Adversarial review:** [`../research/adversarial-review-notes.md`](../research/adversarial-review-notes.md)
 
@@ -11,11 +11,11 @@
 
 ## Abstract
 
-This working paper develops a conditional operating model for software delivery in which AI agents lead bounded technical execution while humans and human institutions retain authority over product intent, contested values, deployment boundaries, exceptions, and acceptance of residual risk. It separates autonomy into proposal, decision, execution, assurance, release, recovery, and risk-acceptance authority rather than assigning a system one global level. The proposed model connects three continuously revised objects: living intent, an inspectable technical blueprint, and runtime assurance evidence. The paper does not claim that present agents reliably operate enterprise software without close supervision. Current evidence instead shows that measured coding performance depends on task construction, interfaces, scaffolds, environments, and evaluation horizons, while bounded human studies and security research identify comprehension, confidence, and tool-use risks. Agent-first delivery is therefore treated as a frontier proposition. A linked operational protocol specifies comparators, populations, metrics, observation periods, severe-tail rules, and decisions; task-specific numerical margins still require a timestamped Threshold Registry before confirmatory data collection.
+This working paper develops a conditional operating model for software delivery in which AI agents lead bounded evidence mining and technical execution while humans and human institutions retain authority over normative intent, contested values, consequential-action boundaries, exceptions, and acceptance of residual risk. It separates autonomy into evidence acquisition, proposal, decision, execution, assurance, release, recovery, and risk-acceptance authority rather than assigning a system one global level. The proposed model connects four continuously revised objects: an autonomous mining fabric, living intent, an inspectable technical blueprint, and runtime assurance evidence. The paper does not claim that present agents reliably operate enterprise software without close supervision. Current evidence instead shows that measured coding performance depends on task construction, interfaces, scaffolds, environments, and evaluation horizons, while bounded human studies and security research identify comprehension, confidence, and tool-use risks. Agent-first delivery is therefore treated as a frontier proposition. A linked operational protocol specifies comparators, populations, metrics, observation periods, severe-tail rules, and decisions; task-specific numerical margins still require a timestamped Threshold Registry before confirmatory data collection.
 
 ## 1. Thesis and non-claim
 
-> `FRONTIER PROPOSITION` In delivery settings where agent systems meet preregistered, stratum-specific capability, security, and assurance thresholds, agents may perform most bounded technical execution. Designated human institutions would retain authority over goals, constraints, deployment boundaries, exceptions, and acceptance of residual risk. This paper asks when that arrangement outperforms human-led and other hybrid alternatives.
+> `FRONTIER PROPOSITION` In delivery settings where agent systems meet preregistered, stratum-specific capability, privacy, security, and assurance thresholds, agents may perform most bounded evidence gathering, technical discovery, and execution. Designated human institutions would retain authority over goals, constraints, deployment boundaries, exceptions, and acceptance of residual risk. This paper asks when that arrangement outperforms human-led and other hybrid alternatives.
 
 “Human-second” refers to the allocation of technical execution, not to human worth, chronological precedence, accountability, or institutional rank. Humans may establish intent before any agent acts. Nor does the title imply that every technical decision is normatively neutral. Architecture, privacy, accessibility, security, labor, and distributional choices often encode values and therefore require explicit authority and escalation.
 
@@ -33,6 +33,8 @@ The proposal is not current universal readiness. It is governed by the linked pr
 6. How do autonomous-work duration and generated-change size affect human situation awareness and recovery?
 7. For which task and consequence classes does agent-first delivery outperform human-led or continuously supervised alternatives?
 8. What institutional records and arrangements keep responsibility assignable when execution is automated?
+9. Can autonomous taste, research, context, codebase, risk, evaluation, and feedback mining reduce routine human labor without increasing protected-outcome failures?
+10. Which confidence, provenance, privacy, contradiction, consequence, and reversibility conditions should force abstention or human escalation?
 
 ## 3. Definitions
 
@@ -49,6 +51,12 @@ The proposal is not current universal readiness. It is governed by the linked pr
 **Meaningful human authority.** An identified decision-maker has timely decision-relevant evidence, competent advice, and enforceable powers to pause, reject, constrain, or reverse an action.
 
 **Independent assurance.** Evaluation separated enough in incentives, context, permissions, implementation, and error sources to reduce common-mode failure. A second invocation of the same model is not independent by definition.
+
+**Autonomous mining fabric.** Authorized, provenance-preserving collection and analysis of decision-relevant evidence before and during execution. Mining does not authorize covert surveillance, unbounded scraping, or automatic revision of goals.
+
+**Provisional preference model.** A versioned, correctable hypothesis about taste or priorities inferred from explicit selections, edits, rejections, artifacts, or authorized interaction history. It is evidence for option generation, not normative authority.
+
+**Selective abstention.** Refusal to infer or act when calibrated confidence, authority, privacy, consequence, reversibility, or evidence-integrity conditions fail. A confidence score alone is not a governance rule.
 
 Each claimed assurance path must register an independence profile covering provider/model/training lineage; prompt and context; retrieval and memory; implementation ownership; tools, permissions, and credentials; test/oracle and evidence channels; incentives; and compromise domains. Shared-model or shared-prompt review is dependent checking unless measured otherwise. Independence claims require seeded/adversarial probes of common-mode escape and false assurance, integrity-protected out-of-band evidence where feasible, evaluator rotation or equivalent anti-collusion controls, and fail-closed release when required independence evidence is absent.
 
@@ -96,19 +104,33 @@ A scalar “autonomy level” hides the distribution of power. The operating mod
 
 This hypothesis fails if scalar policies produce equal or better outcomes with less complexity.
 
-## 6. The three-object control architecture
+## 6. The four-object control architecture
 
-### 6.1 Living intent
+### 6.1 Autonomous mining fabric
+
+The [Autonomous Mining Control Plane](../research/autonomous-mining-control-plane.md) defines twelve functional miners: research and precedent; taste and preference; user, behavior, and context; problem and opportunity; requirement and constraint; codebase, architecture, and dependency; risk, security, privacy, and compliance; evaluation and oracle; telemetry and outcome; failure and incident; feedback, contradiction, and uncertainty; and process and automation mining.
+
+Every mined item carries source/version, collection time, collector identity, authority or consent basis, integrity reference, scope, freshness, confidence method, uncertainty, contradictions, sensitivity, allowed uses, and proposed effect. Repetition is not independent confirmation. Untrusted sources remain isolated from privileged action.
+
+> `EVIDENCE` Pairwise human comparisons trained reward models for bounded Atari and simulated-robotics tasks with feedback on less than 1% of interactions in Christiano et al.'s experiments ([Christiano et al.](https://proceedings.neurips.cc/paper/2017/hash/d5e2c0adad503c91f91df240d0cd4e49-Abstract.html)). This supports only the premise that sparse comparisons can sometimes train bounded preference models; it does not establish product taste, legitimate authority, or software-delivery transfer.
+
+> `EVIDENCE` SelectiveNet formalizes a reject option and a risk–coverage trade-off for bounded supervised classification and regression ([Geifman and El-Yaniv](https://proceedings.mlr.press/v97/geifman19a.html)). It does not validate confidence thresholds for agent governance.
+
+> `EVIDENCE` Armstrong and Mindermann show that observed behavior does not in general identify a unique reward function separately from assumptions about the agent's planning algorithm; simplicity alone can select degenerate explanations ([Armstrong and Mindermann](https://proceedings.neurips.cc/paper_files/paper/2018/hash/d89a66c7c80a29b1bdbab0f2a1a94af8-Abstract.html)). This blocks treating behavior as self-authenticating intent without showing that every bounded preference predictor is useless.
+
+> `FRONTIER PROPOSITION` A provenance-bearing mining fabric can perform routine discovery and synthesis before asking humans, then emit a bounded decision packet only when registered exception conditions fire. This proposition fails if collection, curation, privacy, assurance, and recovery costs erase the reduction in human burden or worsen protected outcomes.
+
+### 6.2 Living intent
 
 Intent contains normative commitments and unresolved questions. Agents may identify contradictions and propose revisions, but telemetry cannot silently redefine goals.
 
 > `FRONTIER PROPOSITION` Runtime evidence may challenge an assumption or motivate an intent-change proposal, but changes to goals, prohibitions, or risk tolerance require an authorized decision and recorded rationale.
 
-### 6.2 Living blueprint
+### 6.3 Living blueprint
 
 The blueprint records the agents’ current technical model, including assumptions and uncertainty. It differs from a static design document only if it is continuously reconciled with implementation and evidence, versioned, machine-inspectable where possible, and governed by explicit authority rules. This paper does not claim conceptual novelty merely from renaming an evolving specification.
 
-### 6.3 Runtime assurance
+### 6.4 Runtime assurance
 
 NIST SSDF recommends protected environments, integrity, provenance, change tracking, testing, and vulnerability response ([NIST SP 800-218](https://doi.org/10.6028/NIST.SP.800-218)). SLSA provenance can describe how an artifact was produced ([SLSA v1.2](https://slsa.dev/spec/v1.2/provenance)), and OpenInference defines conventions for instrumented agent and tool traces ([OpenInference](https://arize-ai.github.io/openinference/spec/)).
 
@@ -122,13 +144,15 @@ Neither observability nor provenance proves correctness. Sensitive traces also c
 
 A candidate loop is:
 
-1. translate authorized intent into bounded work;
-2. record assumptions and unresolved decisions;
-3. delegate to specialized executors with least privilege;
-4. run deterministic checks and evaluators under a registered independence profile;
-5. escalate uncertainty, conflict, irreversibility, or authority-boundary crossings;
-6. stage release and observe outcomes;
-7. reconcile evidence with the blueprint and propose intent updates when warranted.
+1. authorize sources, purposes, retention, and consequence boundaries;
+2. mine and reconcile research, preferences, user/context, constraints, code, risks, candidate oracles, telemetry, failures, feedback, and process evidence;
+3. preserve provenance, contradictions, uncertainty, sensitivity, and expiry rather than laundering repetition into confidence;
+4. translate authorized intent and mined findings into bounded work;
+5. delegate to specialized executors with least privilege;
+6. run deterministic checks and evaluators under a registered independence profile;
+7. abstain and escalate value conflict, inaccessible private context, low confidence, high consequence, weak reversibility, residual risk, or authority-boundary crossings;
+8. stage release and observe outcomes;
+9. reconcile outcomes with the evidence graph and blueprint, expire stale inferences, and propose intent updates when warranted.
 
 > `FRONTIER PROPOSITION` Nested review can replace some routine human technical review only where assurance independence is demonstrated, common-mode errors are measured, and humans retain effective intervention and recovery powers.
 
@@ -138,9 +162,13 @@ Separating capable execution from independently enforced safety envelopes and re
 
 ## 8. Human roles and accountability
 
-Humans may serve as sources of situated context, product-intent authorities, adjudicators of contested values, designers of delegation boundaries, exception resolvers, incident governors, and risk acceptors. Yet nominal approval is not meaningful control.
+Humans may serve as product-intent authorities, adjudicators of contested values, providers of private or inaccessible situated context, designers of delegation boundaries, exception resolvers, incident governors, and risk acceptors. They should not be the default researcher, taste transcriber, requirements clerk, routine reviewer, or progress monitor when authorized evidence can be mined and checked autonomously. Yet nominal approval is not meaningful control.
 
 > `INFORMED HYPOTHESIS` Sparse strategic steering will outperform continuous micro-approval only when actions are bounded, observable, reversible, and independently checked.
+
+The exception policy requires a human or designated institution for normative intent or risk-tolerance changes; materially contested preferences; inaccessible private context; privacy-sensitive collection, inference, retention, sharing, or use; calibrated low-confidence conflict; high-consequence or weakly reversible action; residual-risk acceptance; or failed provenance, independence, containment, veto, or recovery controls. The escalation artifact is a decision packet containing options, evidence, disagreements, consequences, reversibility, recommendation, and the exact authority requested.
+
+Taste mining requires consent or another valid authority basis, correction and deletion, multiple stakeholder models, protection against proxy discrimination, and option diversity. Explicit current direction outranks inferred history. No telemetry-derived preference may silently become a goal or prohibition.
 
 Responsibility must not collapse onto a nominal approver. It should be allocated among organizations and natural persons according to authority, knowledge, control, and legal duty. Vendors, deployers, executives, control designers, operators, and assurance providers may each bear distinct responsibilities.
 
@@ -160,11 +188,11 @@ The operating model must also account for displaced human labor and governance w
 
 ## 10. Scope and limitations
 
-This paper does not establish current readiness, legal compliance, universal economic advantage, safety in high-consequence domains, reliable interpretation of contested intent, independent peer-agent review, or a guaranteed autonomy timeline. Its sources are purposive rather than systematic. Benchmark and early-assistant results may not transfer to current systems or embedded organizational work.
+This paper does not establish current readiness, legal compliance, universal economic advantage, safety in high-consequence domains, reliable interpretation of contested intent or taste, reliable autonomous mining, independent peer-agent review, or a guaranteed autonomy timeline. Its sources are purposive rather than systematic. Benchmark and early-assistant results may not transfer to current systems or embedded organizational work.
 
 ## 11. Operational evaluation and rejection agenda
 
-The [operational protocol](../research/preregistration-evaluation-protocol.md) defines `H`, `C`, `S`, and `A` arms; professional/system populations; T1–T4 strata; fidelity; formulas; protected-outcome noninferiority gates; randomization, matching, blinding, multiplicity, missingness, observation, severe-tail suspension, and AF1–AF6 decisions. Because numerical margins and samples are not frozen, this is an operational template, not a completed empirical preregistration.
+The [operational protocol](../research/preregistration-evaluation-protocol.md) defines `H`, `C`, `S`, and `A` arms; mining-enabled and mining-disabled treatments; professional/system populations; T1–T4 strata; fidelity; formulas; protected-outcome noninferiority gates; randomization, matching, blinding, multiplicity, missingness, observation, severe-tail suspension, and AF1–AF7 decisions. Because numerical margins and samples are not frozen, this is an operational template, not a completed empirical preregistration.
 
 - **AF1 — Strategic steering:** reject for a task class if continuous approval yields lower risk-adjusted loss without prohibitive latency.
 - **AF2 — Traceability:** weaken if intent–blueprint–evidence links do not improve drift detection or resolution over simpler controls.
@@ -172,9 +200,10 @@ The [operational protocol](../research/preregistration-evaluation-protocol.md) d
 - **AF4 — Authority decomposition:** weaken if scalar controls match safety and operability with lower complexity.
 - **AF5 — Nested assurance:** weaken if gains vanish after controlling for compute, tests, and tools, or if correlated failures dominate.
 - **AF6 — Comparative performance:** reject wherever matched agent-first systems are worse on quality, security, maintainability, recovery, total cost, or effective human control.
+- **AF7 — Autonomous mining:** reject or narrow where mining fails to reduce routine human burden or improve discovery, or where it increases privacy/security violations, unauthorized profiling, omitted constraints, normative drift, false confidence, severe failures, or total cost.
 
 AF6 retains agent-first for a registered stratum only if strategically steered execution is noninferior on every protected outcome and meaningful human control, passes severe-tail rules, and improves a designated efficiency outcome by the frozen minimum effect. Any protected-margin breach, sentinel boundary, ineffective veto/recovery, or erased economic benefit rejects it for that stratum. No pooled average establishes universal superiority.
 
 ## 12. Conclusion
 
-Agent-first delivery is not established fact. It is a conditional design proposition: separate technical execution from normative authority; bound privilege; preserve reversibility; produce attributable evidence; and test whether human intervention improves risk-adjusted outcomes rather than merely adding delay. The proposition deserves evaluation precisely because both optimistic benchmark extrapolation and reflexive human-approval requirements can create false confidence.
+Agent-first delivery is not established fact. It is a conditional design proposition: autonomously mine authorized evidence before asking humans; separate technical execution from normative authority; make inferred taste provisional and correctable; abstain at registered boundaries; bound privilege; preserve reversibility; produce attributable evidence; and test whether human intervention improves risk-adjusted outcomes rather than merely adding delay. The proposition deserves evaluation precisely because both optimistic benchmark extrapolation and reflexive human-approval requirements can create false confidence.

@@ -1,6 +1,6 @@
 # Preliminary Evidence Audit
 
-**Audit date:** 2026-07-30  
+**Audit date:** 2026-07-31
 **Status:** Working research control; not peer reviewed  
 **Scope:** `README.md`, `research/openalex-evidence.json`, and `research/evidence-admissibility-ledger.md`
 
@@ -28,6 +28,9 @@ The repository has a disciplined epistemic vocabulary and a useful editorial gat
 6. Peer-agent review is not independent assurance unless error diversity, incentives, context, permissions, and evaluation separation are engineered and tested.
 7. Observability and provenance aid reconstruction and attribution but do not prove semantic correctness or safety.
 8. The anti-specification paper must target a source-defined strong doctrine, not requirements engineering, formal methods, contracts, tests, or iterative specification generally.
+9. Autonomous mining is a proposed control architecture, not an established taxonomy or demonstrated capability.
+10. Taste/preference models are provisional evidence and cannot silently acquire normative authority.
+11. Reduced human dependence must count collection, curation, assurance, privacy, correction, exception, and recovery work.
 
 ## Preliminary evidence admitted for drafting
 
@@ -40,6 +43,9 @@ Only bounded formulations are admitted:
 - Requirements knowledge can be tacit, conflicting, incomplete, and evolutionary.
 - Formal specifications, contracts, and model checking can establish selected properties or expose selected design errors under explicit assumptions.
 - Bounded agents can use test and environment feedback to revise actions; this does not demonstrate persistent autonomous software organizations.
+- Bounded simulated systems can learn reward models from sparse pairwise preferences; this does not demonstrate product taste or legitimate authority.
+- Selective prediction supplies a bounded risk–coverage/reject-option mechanism; it does not establish governance thresholds.
+- NIST AI RMF and W3C PROV-O provide bounded governance-feedback and provenance-representation support, not evidence for the complete mining fabric.
 
 ## Claims blocked from evidentiary presentation
 
@@ -51,6 +57,9 @@ Only bounded formulations are admitted:
 - Runtime evidence generally replaces specification, contracts, tests, formal reasoning, or human authority.
 - A complete human-authored specification has been empirically shown obsolete for adaptive agent teams.
 - The proposed living-intent/blueprint/assurance architecture is a scholarly consensus.
+- Agents reliably infer contested values, product taste, or complete requirements from behavior.
+- Autonomous mining has been shown to reduce human dependence in persistent software organizations.
+- Public or observable evidence is automatically authorized for collection, profiling, retention, or reuse.
 
 ## Research-method limitations
 

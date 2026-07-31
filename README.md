@@ -1,6 +1,6 @@
 # Agent-NextGen SDLC
 
-> A public research repository on software delivery when AI agents lead execution and humans retain intent, taste, normative authority, and responsibility for residual risk.
+> A public research repository on software delivery when AI agents lead evidence mining and technical execution while humans retain legitimate normative authority, consequential-action boundaries, and responsibility for residual risk.
 
 **Repository status:** Research in progress  
 **Publication status:** Working papers, not peer reviewed  
@@ -12,11 +12,11 @@ This repository examines a future software development lifecycle in which capabl
 
 The central question is no longer how agents can assist developers. It is how software organizations should operate when agents can lead technical architecture, implementation, verification, deployment, security work, and production operations across long-running, nested workflows.
 
-Humans remain indispensable, but their role changes. They contribute:
+Humans remain indispensable, but they are not the default research, specification, review, or coordination engine. Authorized agents should first mine and synthesize available evidence. Humans and human institutions contribute or decide where authority or inaccessible context makes that necessary:
 
-- product intent and situated knowledge;
-- taste, judgment, and priorities;
-- private organizational and user context;
+- establishment and revision of normative product intent, prohibitions, and risk tolerance;
+- correction or adjudication of provisional taste and preference models;
+- private organizational and user context that agents cannot lawfully or technically access;
 - normative authority over acceptable outcomes;
 - approval for consequential or irreversible actions;
 - ownership of residual risk.
@@ -29,32 +29,35 @@ The repository develops this thesis through research papers, conceptual models, 
 
 In this model:
 
-1. Humans establish intent, constraints, values, and risk tolerance.
-2. Agent teams translate that intent into architectures, plans, software, tests, deployments, security controls, and operational responses.
+1. Humans establish or authorize normative intent, prohibitions, rights trade-offs, and risk tolerance; agents may identify contradictions and propose revisions but cannot silently change them.
+2. Agent teams autonomously mine authorized research, preferences, user/context evidence, requirements, code, risk, evaluation signals, telemetry, failures, feedback, and process friction before translating bounded findings into architectures, plans, software, tests, deployments, security controls, and operational responses.
 3. Agents may evaluate and revise one another through nested execution and assurance loops; same-family or shared-context review remains dependent checking unless independence is engineered and measured.
-4. Humans intervene where product meaning, taste, private context, normative judgment, or unacceptable residual risk requires them.
+4. Humans intervene by exception where private context, contested values or preferences, low-confidence conflict, high consequence, weak reversibility, control failure, or unacceptable residual risk requires an authorized decision.
 5. Runtime evidence feeds back into the system’s understanding of intent and into subsequent technical decisions.
 
 This is not a proposal to remove humans from software delivery. It is a proposal to stop treating the human-authored specification as the permanent center of the process.
 
-> `INFORMED HYPOTHESIS` For uncertain, reversible, and observable work, a static specification may become an inadequate primary controller when agent teams can discover constraints, test alternatives, and respond to runtime conditions faster than a document can be responsibly revised. The replacement is not “no specification.” It is a proposed continuous relationship among three changing objects:
+> `INFORMED HYPOTHESIS` For uncertain, reversible, and observable work, a static specification may become an inadequate primary controller when agent teams can discover constraints, test alternatives, and respond to runtime conditions faster than a document can be responsibly revised. The replacement is not “no specification.” It is a proposed continuous relationship among four changing objects:
 
+- **Autonomous mining fabric:** authorized, provenance-preserving collection and analysis of research, preference, context, code, risk, evaluation, telemetry, failure, feedback, and process evidence.
 - **Living intent:** the current goals, constraints, priorities, prohibitions, and unresolved product judgments.
 - **Living blueprint:** the agents’ inspectable technical model of the system, including architecture, assumptions, interfaces, controls, tests, and deployment strategy.
 - **Runtime assurance:** evidence from execution, evaluation, observability, security analysis, incidents, and production behavior.
 
-These objects must remain traceable to one another. A system should be able to explain which intent authorized a technical decision, which blueprint encoded it, and which runtime evidence supports or challenges it.
+These objects must remain traceable to one another. A system should be able to explain which source produced a finding, which authority permitted its use, which intent authorized a technical decision, which blueprint encoded it, and which runtime evidence supports or challenges it. The detailed taxonomy and control contract are in the [Autonomous Mining Control Plane](./research/autonomous-mining-control-plane.md).
 
 ## Scope
 
 This repository studies:
 
 - agent-led technical architecture and implementation;
+- autonomous taste, research, user/context, requirement, codebase, risk, evaluation, telemetry, failure, feedback, and process mining;
 - multi-agent planning, delegation, review, and escalation;
 - autonomous testing, deployment, security, and operations;
 - human authority in systems where humans are no longer the main executors;
 - nested high-autonomy teaming loops;
 - continuous intent capture and revision;
+- calibrated abstention and sparse human exception handling;
 - executable and inspectable technical blueprints;
 - runtime assurance and evidence-backed release decisions;
 - trust calibration, failure containment, reversibility, and accountability;
@@ -94,6 +97,7 @@ This paper develops the repository’s constructive thesis. It will examine:
 - nested high-autonomy teaming loops with explicit authority and recovery boundaries;
 - technical delegation, peer review, adversarial checking, and escalation;
 - living intent, living blueprints, and runtime assurance;
+- an autonomous evidence-mining fabric with provenance, privacy, confidence, contradiction, and expiry controls;
 - how responsibility changes when implementation is no longer primarily human work;
 - conditions under which human intervention adds value or creates delay without improving outcomes;
 - mechanisms for traceability, reversibility, containment, and accountable release.
@@ -109,6 +113,7 @@ The paper will investigate whether that doctrine:
 - assumes that relevant knowledge exists before implementation begins;
 - confuses document completeness with shared understanding;
 - forces humans to encode decisions that agents could discover through bounded investigation;
+- ignores evidence agents could mine from authorized preferences, research, code, telemetry, failures, and feedback;
 - suppresses useful adaptation during implementation;
 - privileges conformance over observed system behavior;
 - shifts ambiguity into prose rather than resolving it;
@@ -160,6 +165,10 @@ Agent authority, credentials, data access, deployment permissions, rollback, log
 ### 8. Preserve human authority without assuming human omniscience
 
 Humans may hold legitimate authority while lacking the information or technical bandwidth to make every implementation decision. The research should distinguish authority, expertise, attention, and execution capacity rather than collapsing them into “human oversight.”
+
+### 8a. Mine before asking; abstain before overreaching
+
+Agents should autonomously gather and reconcile authorized evidence before requesting human labor. A request should be a bounded decision packet triggered by registered authority, privacy, confidence, consequence, or reversibility conditions—not an open-ended handoff. Inferred preferences remain provisional and correctable; telemetry cannot silently rewrite intent.
 
 ### 9. Evaluate systems, not isolated model outputs
 
@@ -361,6 +370,7 @@ Current research controls:
 - [Primary-source pinpoint register](./research/source-pinpoint-register.md)
 - [Complete-specification doctrine corpus](./research/complete-spec-doctrine-corpus.md)
 - [Operational preregistration and evaluation protocol](./research/preregistration-evaluation-protocol.md)
+- [Autonomous mining control plane](./research/autonomous-mining-control-plane.md)
 - [2026-07-30 hostile-review battle artifacts — superseded context-incomplete run](./research/battles/2026-07-30-hostile-review/README.md)
 - [2026-07-30 full-context five-CLI hostile-review redo](./research/battles/2026-07-30-full-context-redo/README.md)
 

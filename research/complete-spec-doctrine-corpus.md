@@ -1,7 +1,7 @@
 # Complete-Specification Doctrine Corpus
 
 **Status:** `WORKING DRAFT — NOT PEER REVIEWED`
-**Audit date:** 2026-07-30
+**Audit date:** 2026-07-31
 **Purpose:** Identify real, steelmanned specification-first, specification-as-source, model-as-source, boundary, and taxonomic positions before attributing a target to a school of practice. This is a purposive corpus, not a systematic review, a representative sample, or evidence that any method improves outcomes.
 
 ## Admission rule
@@ -42,6 +42,12 @@ The paper may continue to analyze the **strong complete-spec doctrine** as a cle
 > **Specification-as-primary-controller doctrine:** the specification should remain the authoritative artifact from which implementation is generated, regenerated, approved, or judged, even though the specification may evolve through controlled feedback.
 
 Any critique that depends specifically on frozen prior completeness must remain an analytic argument or empirical hypothesis, not an attributed description of the modern SDD corpus.
+
+## Relationship to the autonomous-mining amendment
+
+The [Autonomous Mining Control Plane](./autonomous-mining-control-plane.md) does not change the corpus or strengthen attribution of the complete-spec limiting case. It changes the proposed alternative: agents may gather authorized, provenance-bearing evidence before requesting human specification work. This remains distinct from a claim that specification-as-source practices prohibit research or feedback; DC-S1–DC-S3 explicitly include exploration, iteration, or implementation/production feedback.
+
+Accordingly, Paper II must compare `LG-M1` not only with the analytic `CS` condition but with the strongest iterative/spec-anchored `IS` practice. If mining outputs are simply incorporated into an evolving authoritative specification at equal or lower cost and risk, the claimed operating-model distinction weakens or fails.
 
 ## Exclusion rule
 
